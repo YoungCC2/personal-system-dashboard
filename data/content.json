@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-10-27 09:05",
-  "generatedAtIso": "2026-10-27T01:05:36.224Z",
+  "generatedAt": "2026-11-25 21:10",
+  "generatedAtIso": "2026-11-25T13:10:18.436Z",
   "latestReportDate": "2026-10-27",
-  "latestDailyDate": "2026-10-26",
+  "latestDailyDate": "2026-11-25",
   "freshness": {
     "status": "current",
     "label": "数据已同步"
   },
   "calendar": {
-    "isoWeek": 44,
-    "monthLabel": "10月",
+    "isoWeek": 48,
+    "monthLabel": "11月",
     "yearLabel": "2026年"
   },
   "metrics": {
     "educationWeekly": 13,
     "growthWeekly": 13,
-    "educationDaily": 77,
-    "growthDaily": 75,
-    "latestSignals": 2,
+    "educationDaily": 79,
+    "growthDaily": 77,
+    "latestSignals": 3,
     "actionCards": 1,
     "practiceRecords": 5
   },
@@ -34,6 +34,58 @@
       "path": "decisions.md",
       "actionCard": false,
       "signalCount": null
+    },
+    {
+      "id": "education-inbox-2026-11-25.md",
+      "type": "education",
+      "kind": "daily",
+      "title": "教育外部信号素材｜2026-11-25",
+      "date": "2026-11-25",
+      "period": "2026-11-25",
+      "excerpt": "发布日期：2026-11-19",
+      "body": "# 教育外部信号素材｜2026-11-25\n\n## 1. 有道三季度学习服务与智能硬件收入同比下降\n\n- **来源**：[有道财报原文（SEC 存档）](https://www.sec.gov/Archives/edgar/data/1781753/000095010326017823/dp257128_ex9901.htm)、[网易投资者演示材料](https://ir.netease.com/static-files/0927b01f-faf7-4aa0-9b8b-fa71fc605075)\n- **发布日期**：2026-11-19\n- **抓取日期**：2026-11-25\n- **事实**：有道公布未经审计的三季度业绩。学习服务净收入为人民币 6.094 亿元，同比下降 5.2%；智能硬件净收入为 1.452 亿元，同比下降 40.9%；公司营业利润为 3370 万元，同比增长 19.2%。网易同期披露有道领世推出 AI 试卷分析功能。\n- **意义**：后续跟踪该竞品时，可分别观察 AI 功能上线后的学习服务转化、硬件收入和毛利率。单季财报还不足以判断新功能的收入贡献。\n- **置信度**：高（分部数据和产品更新分别来自公司财报与母公司披露）\n- **评分**：新颖度 1/2｜可靠度 2/2｜相关度 2/2｜可行动性 1/2｜总分 6/8\n- **标签**：#竞品 #有道 #AI学习 #智能硬件\n\n## 今日结论\n\n- 达标素材 1 条，为今日首次收录的近日公告。另查教育政策、学签、托福、雅思和少儿英语；部分官方入口出现重定向、访问限制或需要 JavaScript，覆盖有限。\n- 本次无新增实践或行动卡。\n",
+      "path": "education/inbox/2026-11-25.md",
+      "actionCard": false,
+      "signalCount": 1
+    },
+    {
+      "id": "growth-inbox-2026-11-25.md",
+      "type": "growth",
+      "kind": "daily",
+      "title": "成长外部信号素材｜2026-11-25",
+      "date": "2026-11-25",
+      "period": "2026-11-25",
+      "excerpt": "发布日期：2026-11-23",
+      "body": "# 成长外部信号素材｜2026-11-25\n\n## 1. GitHub Code Quality 会让格式错误的覆盖率上传直接失败\n\n- **来源**：[GitHub 官方公告](https://github.blog/changelog/2026-11-23-code-coverage-uploads-now-flag-invalid-report-formats/)\n- **发布日期**：2026-11-23\n- **抓取日期**：2026-11-25\n- **事实**：启用了 GitHub Code Quality 的仓库中，覆盖率上传步骤会校验 Cobertura XML，格式不受支持时直接失败并显示原因。对可解析报告会跳过缺少有效行号或命中次数的个别条目。适用于 GitHub Team 和 Enterprise Cloud，含数据驻留版本。\n- **意义**：如果现有流水线新增格式错误，可先核对覆盖率输出和上传路径，再调整测试配置；验收时同时检查上传结果和 PR 中的覆盖率显示。\n- **置信度**：高（官方说明校验、报错和适用范围）\n- **评分**：新颖度 2/2｜可靠度 2/2｜相关度 2/2｜可行动性 2/2｜总分 8/8\n- **标签**：#GitHubActions #测试覆盖率 #CI\n\n## 2. GitHub Desktop 支持同一主机登录多个账户\n\n- **来源**：[GitHub 官方公告](https://github.blog/changelog/2026-11-19-github-desktop-now-supports-multiple-accounts-per-host/)\n- **发布日期**：2026-11-19\n- **抓取日期**：2026-11-25\n- **事实**：GitHub Desktop 3.7.0 支持同主机登录多个账户，覆盖 GitHub.com、GitHub Enterprise Server 与 GHE.com。可按仓库绑定账户，已有仓库沿用此前使用的账户。\n- **意义**：在 Desktop 上并行处理个人与工作仓库时，可按仓库核对账户绑定，减少来回登录。独立终端和其他 Git 客户端仍应检查各自的凭据配置。\n- **置信度**：高（官方明确版本、适用主机及仓库迁移行为）\n- **评分**：新颖度 1/2｜可靠度 2/2｜相关度 2/2｜可行动性 2/2｜总分 7/8\n- **标签**：#GitHubDesktop #账户管理 #开发效率\n\n## 今日结论\n\n- 达标素材 2 条，为今日首次收录的近日公告。\n- 本次无新增实践或行动卡。\n",
+      "path": "growth/inbox/2026-11-25.md",
+      "actionCard": false,
+      "signalCount": 2
+    },
+    {
+      "id": "education-inbox-2026-10-27.md",
+      "type": "education",
+      "kind": "daily",
+      "title": "教育行业素材｜2026-10-27",
+      "date": "2026-10-27",
+      "period": "2026-10-27",
+      "excerpt": "发布日期：2026-10-27",
+      "body": "# 教育行业素材｜2026-10-27\n\n## 1. 新西兰调整学生签证工作条件与部分课程后停留期限\n\n- **来源**：[新西兰移民局官方公告](https://www.immigration.govt.nz/about-us/news-centre/changes-to-student-visas/)\n- **发布日期**：2026-10-27\n- **抓取日期**：2026-10-27\n- **事实**：官方宣布4项调整自10月27日起生效：移除研究型硕士不限时工作权，硕士统一为每周25小时、假期可全职；明确英语能力是判断能否遵守学生签证条件的重要因素；扩大可正式暂停审理的情形，包含教育机构合规性尚在判断中；原按课程结束后1个月确定到期的情形延长为2个月，3月31日这一到期安排不变。\n- **意义**：留学咨询应核对硕士类别、语言证明与课程后时间规划，不能把“延长1个月”泛化为所有学生统一延期。公告未在本次正文详列现有持有人过渡细节，实际工作和停留仍须核对本人签证条件及官方详细指引。\n- **置信度**：高（移民局全文明确发布日期、生效日与4项变化；不作个案资格判断）\n- **评分**：新颖度2/2｜可靠度2/2｜相关度2/2｜可行动性2/2｜总分8/8\n- **标签**：#新西兰留学 #学生签证 #工作条件 #申请流程\n\n## 采集范围与限制\n\n- 达标素材：1条。先查教育部、IELTS、ETS、指定竞品官网及公司IR，再检索政策、教培、学签、托福/雅思及少儿英语变化。\n- 伴鱼、VIPKID和可读IR未核得新增达标产品、价格、渠道或财务变化；常规营销、笼统版本修复不保存。语言考试官方入口未确认新的达标规则变化，英澳已收录信息不重复保存。\n- 教育部入口重定向循环、叽里呱啦超时、斑马无可提取正文、有道仅返回JavaScript提示，均为核验缺口，不等于无更新；下次优先复查原文、官方应用商店与公告。\n- 无新增行动卡或个人实践，不回填历史文件，未修改旧OpenClaw目录。\n",
+      "path": "education/inbox/2026-10-27.md",
+      "actionCard": false,
+      "signalCount": 1
+    },
+    {
+      "id": "growth-inbox-2026-10-27.md",
+      "type": "growth",
+      "kind": "daily",
+      "title": "成长外部信号素材｜2026-10-27",
+      "date": "2026-10-27",
+      "period": "2026-10-27",
+      "excerpt": "发布日期：2026-10-26",
+      "body": "# 成长外部信号素材｜2026-10-27\n\n## 1. Copilot辅助审批正式可用，仍保留人工审批边界\n\n- **来源**：[GitHub官方公告](https://github.blog/changelog/2026-10-26-github-copilot-assisted-permissions-generally-available/)\n- **发布日期**：2026-10-26\n- **抓取日期**：2026-10-27\n- **事实**：Assisted permissions正式面向Copilot CLI、Copilot app及VS Code提供。模型评估命令、文件路径或URL访问权限请求，被判为明确安全的请求自动继续，其他请求仍需用户批准；企业可单独禁用Assisted或Allow All。可设新会话默认模式，默认不可用或被策略禁止时回到手动审批。\n- **意义**：相较10月19日记录的VS Code控制说明，本次新增跨客户端正式可用状态与默认回退规则。辅助判断不等于无限授权，也不能代替组织策略、沙箱及高风险操作确认；本次不调整本系统权限或安装设置。\n- **置信度**：高（官方全文明确状态、适用客户端和审批逻辑）\n- **评分**：新颖度1/2｜可靠度2/2｜相关度2/2｜可行动性1/2｜总分6/8\n- **标签**：#Copilot #权限治理 #人工审批 #Agent安全\n\n## 今日结论\n\n- 达标素材：1条。已检查GitHub Changelog、VS Code与Anthropic官方入口并按既有素材去重；既有模型对比、Skills治理和指标主题不重复保存。公司资本市场公告不作为技术或效率变化凑数。\n- 无新增真实实践或行动卡，仅保存外部信号，不写入growth/daily，不补写历史日期，未修改旧OpenClaw目录。\n",
+      "path": "growth/inbox/2026-10-27.md",
+      "actionCard": false,
+      "signalCount": 1
     },
     {
       "id": "education-weekly-2026-W44.md",
