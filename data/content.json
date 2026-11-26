@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-26 10:20",
-  "generatedAtIso": "2026-11-26T02:20:24.226Z",
+  "generatedAt": "2026-11-26 21:14",
+  "generatedAtIso": "2026-11-26T13:14:56.505Z",
   "latestReportDate": "2026-11-26",
-  "latestDailyDate": "2026-11-25",
+  "latestDailyDate": "2026-11-26",
   "freshness": {
     "status": "current",
     "label": "数据已同步"
@@ -15,8 +15,8 @@
   "metrics": {
     "educationWeekly": 13,
     "growthWeekly": 14,
-    "educationDaily": 79,
-    "growthDaily": 77,
+    "educationDaily": 80,
+    "growthDaily": 78,
     "latestSignals": 3,
     "actionCards": 1,
     "practiceRecords": 5
@@ -34,6 +34,32 @@
       "path": "decisions.md",
       "actionCard": false,
       "signalCount": null
+    },
+    {
+      "id": "education-inbox-2026-11-26.md",
+      "type": "education",
+      "kind": "daily",
+      "title": "教育外部信号素材｜2026-11-26",
+      "date": "2026-11-26",
+      "period": "2026-11-26",
+      "excerpt": "发布日期：2026-11-26",
+      "body": "# 教育外部信号素材｜2026-11-26\n\n## 1. 英国担保学习签证签发量同比下降 23%\n\n- **来源**：[英国 Home Office 学习签证官方统计](https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-september-2026/why-do-people-come-to-the-uk-study)\n- **发布日期**：2026-11-26\n- **抓取日期**：2026-11-26\n- **事实**：截至 2026 年 9 月的 12 个月，英国共签发 335,801 份担保学习签证，同比下降 23%。主申请人获签 322,287 份，其中中国籍主申请人获签 80,932 份，占 25%，居各国籍首位。硕士层级签发量为 181,920 份，同比下降 29%。\n- **意义**：跟踪英国留学市场时，可分别观察主申请人、国籍和课程层级，避免把总体缩减直接套到中国学生或某一院校。这组数据衡量签发量，无法单独得出申请通过率或实际入学人数。\n- **置信度**：高（官方统计给出覆盖期、分组和计数口径）。\n- **评分**：新颖度 2/2｜可靠度 2/2｜相关度 2/2｜可行动性 1/2｜总分 7/8\n- **标签**：#英国留学 #学签 #官方统计\n\n## 今日结论\n\n- 达标素材 1 条。另查教育政策、教培、托福、雅思、少儿英语与指定竞品。部分政府和公司 IR 入口返回访问限制或空内容，相关范围仍有核验缺口。伴鱼自营营销榜单缺乏可独立核验的新产品、价格或渠道变化，未收录。\n- 本次无新增实践或行动卡。\n",
+      "path": "education/inbox/2026-11-26.md",
+      "actionCard": false,
+      "signalCount": 1
+    },
+    {
+      "id": "growth-inbox-2026-11-26.md",
+      "type": "growth",
+      "kind": "daily",
+      "title": "成长外部信号素材｜2026-11-26",
+      "date": "2026-11-26",
+      "period": "2026-11-26",
+      "excerpt": "发布日期：2026-11-25",
+      "body": "# 成长外部信号素材｜2026-11-26\n\n## 1. Anthropic 用新旧实现对照验证 Messages API 迁移\n\n- **来源**：[Anthropic 工程复盘](https://www.anthropic.com/research/migrating-api-to-rust)\n- **发布日期**：2026-11-25\n- **抓取日期**：2026-11-26\n- **事实**：在从 Python 迁移至 Rust 时，Anthropic 比较两套实现处理同一输入时的行为，用差异指纹归并重复问题。修复先在沙箱中比较输入和模拟模型输出，通过评审后再用生产影子流量验证。\n- **意义**：重构时可先选择一组旧行为作为基线，给每类可复现差异增加回归测试，并在切换前验证集成路径。\n- **置信度**：高（工程团队第一手复盘，描述实际实施方法）。\n- **评分**：新颖度 2/2｜可靠度 2/2｜相关度 2/2｜可行动性 2/2｜总分 8/8\n- **标签**：#重构 #回归验证 #Rust\n\n## 2. GitHub Issue 状态与仓库看板进入公开预览\n\n- **来源**：[GitHub 官方公告](https://github.blog/changelog/2026-11-23-issue-statuses-and-repository-boards-are-in-public-preview/)\n- **发布日期**：2026-11-23\n- **抓取日期**：2026-11-26\n- **事实**：Issue 可标记待办、进行中、评审中等状态，仓库保存视图支持看板布局和拖动更新。关联草稿 PR 等事件可自动变更状态，GitHub Project 中有匹配的状态值时可双向同步。\n- **意义**：只需跟踪单仓库进度时，可评估仓库级看板能否满足需求。已有 Projects 流程的团队可先核对匹配状态和 PR 事件是否会改变现有分栏。\n- **置信度**：高（官方公告列明预览状态、布局和同步条件）。\n- **评分**：新颖度 1/2｜可靠度 2/2｜相关度 2/2｜可行动性 2/2｜总分 7/8\n- **标签**：#GitHubIssues #项目协作 #工作流\n\n## 今日结论\n\n- 达标素材 2 条，均为本次首次收录的近日发布。\n- 本次无新增实践或行动卡。\n",
+      "path": "growth/inbox/2026-11-26.md",
+      "actionCard": false,
+      "signalCount": 2
     },
     {
       "id": "growth-weekly-2026-W48.md",
