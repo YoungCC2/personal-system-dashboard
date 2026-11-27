@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-26 21:14",
-  "generatedAtIso": "2026-11-26T13:14:56.505Z",
+  "generatedAt": "2026-11-27 22:31",
+  "generatedAtIso": "2026-11-27T14:31:21.477Z",
   "latestReportDate": "2026-11-26",
-  "latestDailyDate": "2026-11-26",
+  "latestDailyDate": "2026-11-27",
   "freshness": {
     "status": "current",
     "label": "数据已同步"
@@ -15,8 +15,8 @@
   "metrics": {
     "educationWeekly": 13,
     "growthWeekly": 14,
-    "educationDaily": 80,
-    "growthDaily": 78,
+    "educationDaily": 81,
+    "growthDaily": 79,
     "latestSignals": 3,
     "actionCards": 1,
     "practiceRecords": 5
@@ -34,6 +34,32 @@
       "path": "decisions.md",
       "actionCard": false,
       "signalCount": null
+    },
+    {
+      "id": "education-inbox-2026-11-27.md",
+      "type": "education",
+      "kind": "daily",
+      "title": "教育外部信号素材｜2026-11-27",
+      "date": "2026-11-27",
+      "period": "2026-11-27",
+      "excerpt": "发布日期：2026-11-23",
+      "body": "# 教育外部信号素材｜2026-11-27\n\n## 1. 新西兰两类毕业工签申请迁入新版线上系统\n\n- **来源**：[新西兰移民局公告](https://www.immigration.govt.nz/about-us/news-centre/post-study-and-short-term-graduate-work-visas-now-on-enhanced-immigration-online/)、[毕业工签签证页](https://www.immigration.govt.nz/visas/post-study-work-visa/)\n- **发布日期**：2026-11-23\n- **抓取日期**：2026-11-27\n- **事实**：新西兰移民局确认，Post-Study Work Visa 和 Short-Term Graduate Work Visa 的申请于 11 月 23 日迁入新版 Immigration Online 系统。两类签证各有申请条件，具体期限应以对应签证页为准。\n- **意义**：更新留学后续服务的申请入口和操作说明，提交前按签证类别核对资格与期限。系统迁移本身不改变个人是否符合资格。\n- **置信度**：高（移民局公告明确迁移日期与范围）。\n- **评分**：新颖度 1/2｜可靠度 2/2｜相关度 2/2｜可行动性 2/2｜总分 7/8\n- **标签**：#新西兰留学 #毕业工签 #申请流程\n\n## 今日结论\n\n- 达标素材 1 条。另查教育政策、教培、托福、雅思、少儿英语与指定竞品。部分教育部和竞品官方入口受重定向、访问限制或无可读内容影响，相关范围保留核验缺口。\n- 本次无新增实践或行动卡。\n",
+      "path": "education/inbox/2026-11-27.md",
+      "actionCard": false,
+      "signalCount": 1
+    },
+    {
+      "id": "growth-inbox-2026-11-27.md",
+      "type": "growth",
+      "kind": "daily",
+      "title": "成长外部信号素材｜2026-11-27",
+      "date": "2026-11-27",
+      "period": "2026-11-27",
+      "excerpt": "发布日期：2026-11-25",
+      "body": "# 成长外部信号素材｜2026-11-27\n\n## 1. Cloudflare D1 Insights 新增索引建议\n\n- **来源**：[Cloudflare D1 更新公告](https://developers.cloudflare.com/changelog/post/2026-11-25-d1-index-recommendations/)\n- **发布日期**：2026-11-25\n- **抓取日期**：2026-11-27\n- **事实**：D1 Insights 会给出建议的索引定义、预计受益的查询和对应使用指标。可通过数据库 Metrics 页面或 CLI 查看，并可通过控制台、CLI 或 API 控制该功能。\n- **意义**：排查慢查询时可以先据此确定候选索引，再用实际执行计划和读写测试验证收益与维护成本。\n- **置信度**：高（官方公告明确输出内容和查看方式）。\n- **评分**：新颖度 2/2｜可靠度 2/2｜相关度 2/2｜可行动性 2/2｜总分 8/8\n- **标签**：#CloudflareD1 #数据库 #查询性能\n\n## 2. Cloudflare 发布 Search for Agents 测试版\n\n- **来源**：[Cloudflare AI Search 更新公告](https://developers.cloudflare.com/changelog/post/2026-11-25-search-for-agents/)\n- **发布日期**：2026-11-25\n- **抓取日期**：2026-11-27\n- **事实**：启用后，Cloudflare 创建 AI Search 实例、开始索引网站内容，并在站点域名上提供可发现的搜索入口。入口支持关键词和自然语言查询，返回 Markdown 内容。各计划均可使用，计费和限额沿用 AI Search。\n- **意义**：维护公开文档站时，可评估能否减少单独搭建搜索集成的工作。试用前可核对索引范围、查询结果质量及用量。\n- **置信度**：高（官方公告说明行为、计划与用量边界）。\n- **评分**：新颖度 2/2｜可靠度 2/2｜相关度 2/2｜可行动性 1/2｜总分 7/8\n- **标签**：#Cloudflare #AISearch #文档检索\n\n## 今日结论\n\n- 达标素材 2 条，均为本次首次收录的近日发布。\n- 本次无新增实践或行动卡。\n",
+      "path": "growth/inbox/2026-11-27.md",
+      "actionCard": false,
+      "signalCount": 2
     },
     {
       "id": "education-inbox-2026-11-26.md",
