@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-27 22:31",
-  "generatedAtIso": "2026-11-27T14:31:21.477Z",
+  "generatedAt": "2026-11-29 21:11",
+  "generatedAtIso": "2026-11-29T13:11:19.267Z",
   "latestReportDate": "2026-11-26",
-  "latestDailyDate": "2026-11-27",
+  "latestDailyDate": "2026-11-29",
   "freshness": {
     "status": "current",
     "label": "数据已同步"
@@ -15,8 +15,8 @@
   "metrics": {
     "educationWeekly": 13,
     "growthWeekly": 14,
-    "educationDaily": 81,
-    "growthDaily": 79,
+    "educationDaily": 82,
+    "growthDaily": 80,
     "latestSignals": 3,
     "actionCards": 1,
     "practiceRecords": 5
@@ -34,6 +34,32 @@
       "path": "decisions.md",
       "actionCard": false,
       "signalCount": null
+    },
+    {
+      "id": "education-inbox-2026-11-29.md",
+      "type": "education",
+      "kind": "daily",
+      "title": "教育外部信号素材｜2026-11-29",
+      "date": "2026-11-29",
+      "period": "2026-11-29",
+      "excerpt": "发布日期：2026-11-27",
+      "body": "# 教育外部信号素材｜2026-11-29\n\n## 1. 澳大利亚对部分境内签证申请加收 1,500 澳元\n\n- **来源**：[澳大利亚联邦法规登记册](https://www.legislation.gov.au/F2026L01607/asmade)、[法规解释说明](https://www.legislation.gov.au/F2026L01607/asmade/2026-11-27/es/original/epub/OEBPS/document_1/document_1.html)\n- **发布日期**：2026-11-27\n- **抓取日期**：2026-11-29\n- **事实**：新规自 11 月 28 日生效。适用的澳大利亚境内申请在首期签证申请费之外加收 1,500 澳元，留学相关类别包括 500 学生签、590 学生监护人签和 485 临时毕业生签。部分合并申请人也适用。500 类的豁免包括持有效东盟成员国护照，以及符合规定的 ELICOS 或非学历课程申请人。\n- **意义**：更新预算表时可按递交日期、申请人所在地、签证类别和豁免条件核对附加费。个案仍需分别核验境内递交资格及合并申请规则。\n- **置信度**：高（法规原文和官方说明明确生效日期、金额及适用范围）。\n- **评分**：新颖度 2/2｜可靠度 2/2｜相关度 2/2｜可行动性 2/2｜总分 8/8\n- **标签**：#澳大利亚留学 #学签 #签证费用\n\n## 今日结论\n\n- 达标素材 1 条。另查教育政策、教培、托福、雅思、少儿英语及指定竞品。部分政府或竞品入口受超时、访问限制或无可读内容影响，保留核验缺口。\n- 本次无新增实践或行动卡。\n",
+      "path": "education/inbox/2026-11-29.md",
+      "actionCard": false,
+      "signalCount": 1
+    },
+    {
+      "id": "growth-inbox-2026-11-29.md",
+      "type": "growth",
+      "kind": "daily",
+      "title": "成长外部信号素材｜2026-11-29",
+      "date": "2026-11-29",
+      "period": "2026-11-29",
+      "excerpt": "发布日期：2026-11-27",
+      "body": "# 成长外部信号素材｜2026-11-29\n\n## 1. Rust 1.100.1 修复迭代器类型推断回归\n\n- **来源**：[Rust 发布团队公告](https://blog.rust-lang.org/2026/11/27/Rust-1.100.1/)\n- **发布日期**：2026-11-27\n- **抓取日期**：2026-11-29\n- **事实**：Rust 1.100.1 回退了 1.100.0 对不稳定 const Iterator 的一项改动。原改动意外导致稳定版编译器无法识别部分类型已有的 Iterator 实现。\n- **意义**：若同一份代码在升级至 1.100.0 后才出现迭代器相关编译错误，可先用 1.100.1 复跑构建，再判断是否需要改业务代码。\n- **置信度**：高（发布团队明确说明回归及修复范围）。\n- **评分**：新颖度 2/2｜可靠度 2/2｜相关度 1/2｜可行动性 2/2｜总分 7/8\n- **标签**：#Rust #编译器 #回归\n\n## 2. Cloudflare Workers 支持在默认域名和本地使用图片转换 URL\n\n- **来源**：[Cloudflare 开发者更新公告](https://developers.cloudflare.com/changelog/post/2026-11-25-worker-scoped-url-transformations/)\n- **发布日期**：2026-11-25\n- **抓取日期**：2026-11-29\n- **事实**：图片转换 URL 现支持 workers.dev 子域名及本地开发。Worker 级设置在自定义域名上优先于域级设置。已部署的配置需要显式禁用并重新部署才会关闭，仅删除配置项会保留此前设置。\n- **意义**：可在接入自定义域名前验证响应式图片。已有站点可在测试环境先核对来源域名限制和配置优先级，并验证关闭流程。\n- **置信度**：高（官方公告列明使用范围、优先级和关闭方式）。\n- **评分**：新颖度 1/2｜可靠度 2/2｜相关度 2/2｜可行动性 2/2｜总分 7/8\n- **标签**：#CloudflareWorkers #图片优化 #本地开发\n\n## 今日结论\n\n- 达标素材 2 条，均为本次首次收录的近日发布。\n- 本次无新增实践或行动卡。\n",
+      "path": "growth/inbox/2026-11-29.md",
+      "actionCard": false,
+      "signalCount": 2
     },
     {
       "id": "education-inbox-2026-11-27.md",
