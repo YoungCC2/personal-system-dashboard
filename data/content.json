@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-11-29 21:11",
-  "generatedAtIso": "2026-11-29T13:11:19.267Z",
+  "generatedAt": "2026-11-30 21:11",
+  "generatedAtIso": "2026-11-30T13:11:57.177Z",
   "latestReportDate": "2026-11-26",
-  "latestDailyDate": "2026-11-29",
+  "latestDailyDate": "2026-11-30",
   "freshness": {
     "status": "current",
     "label": "数据已同步"
   },
   "calendar": {
-    "isoWeek": 48,
+    "isoWeek": 49,
     "monthLabel": "11月",
     "yearLabel": "2026年"
   },
   "metrics": {
     "educationWeekly": 13,
     "growthWeekly": 14,
-    "educationDaily": 82,
-    "growthDaily": 80,
+    "educationDaily": 83,
+    "growthDaily": 81,
     "latestSignals": 3,
     "actionCards": 1,
     "practiceRecords": 5
@@ -34,6 +34,32 @@
       "path": "decisions.md",
       "actionCard": false,
       "signalCount": null
+    },
+    {
+      "id": "education-inbox-2026-11-30.md",
+      "type": "education",
+      "kind": "daily",
+      "title": "教育外部信号素材｜2026-11-30",
+      "date": "2026-11-30",
+      "period": "2026-11-30",
+      "excerpt": "发布日期：2026-09-03（规则发布，2026-11-30 生效）",
+      "body": "# 教育外部信号素材｜2026-11-30\n\n## 1. 英国学生签证生活费资金标准上调\n\n- **来源**：[英国移民规则修订 HC 584](https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-584-3-september-2026/statement-of-changes-to-the-immigration-rules-hc-584-3-september-2026-accessible)、[GOV.UK 学生签证资金说明](https://www.gov.uk/student-visa/money)\n- **发布日期**：2026-09-03（规则发布，2026-11-30 生效）\n- **抓取日期**：2026-11-30\n- **事实**：对适用资金要求的 Student 路线申请人，伦敦就读的生活费标准从每月 1,529 英镑升至 1,570 英镑，伦敦以外从 1,171 英镑升至 1,203 英镑，最多计 9 个月。11 月 30 日前已递交的申请按过渡条款适用此前规则。\n- **意义**：按满 9 个月计算，生活费资金门槛分别提高 369 和 288 英镑。更新申请材料或预算时可按递交日期、就读地点和应计月数核对，并另查学费和个案豁免。\n- **置信度**：高（规则条文和现行申请说明金额一致）。\n- **评分**：新颖度 2/2｜可靠度 2/2｜相关度 2/2｜可行动性 2/2｜总分 8/8\n- **标签**：#英国留学 #学生签证 #资金证明\n\n## 今日结论\n\n- 达标素材 1 条，为已公布规则今日生效。另查教育政策、教培、托福、雅思、少儿英语及指定竞品。部分政府和竞品入口超时、拒绝访问或无可读正文，保留核验缺口。\n- 本次无新增实践或行动卡。\n",
+      "path": "education/inbox/2026-11-30.md",
+      "actionCard": false,
+      "signalCount": 1
+    },
+    {
+      "id": "growth-inbox-2026-11-30.md",
+      "type": "growth",
+      "kind": "daily",
+      "title": "成长外部信号素材｜2026-11-30",
+      "date": "2026-11-30",
+      "period": "2026-11-30",
+      "excerpt": "发布日期：2026-11-25",
+      "body": "# 成长外部信号素材｜2026-11-30\n\n## 1. VS Code 1.148 增加远程连接诊断入口\n\n- **来源**：[VS Code 1.148 官方发布说明](https://code.visualstudio.com/updates/v1_148)\n- **发布日期**：2026-11-25\n- **抓取日期**：2026-11-30\n- **事实**：远程环境编辑器新增连接诊断入口。连接失败时，诊断页提供错误说明、对应操作和可供查看的诊断报告。该稳定版还支持在聊天视图或命令面板打开远程工作树清理入口。\n- **意义**：可先用诊断页区分配置、网络和远端环境问题，减少来回切换窗口。分享诊断报告前可先审查其中的主机和环境信息。\n- **置信度**：高（稳定版说明明确入口和行为）。\n- **评分**：新颖度 1/2｜可靠度 2/2｜相关度 2/2｜可行动性 2/2｜总分 7/8\n- **标签**：#VSCode #远程开发 #故障诊断\n\n## 2. Copilot 代码审查将调整组织计费默认值\n\n- **来源**：[GitHub 官方更新公告](https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization/)\n- **发布日期**：2026-11-25\n- **抓取日期**：2026-11-30\n- **事实**：对尚未选定计费方式、使用 Copilot Business 或 Enterprise 的组织，自 12 月 30 日起，持付费许可成员的代码审查默认向仓库所属组织计费。已有明确选择继续生效。未启用 AI Credits 付费用量、计费锁定或无可计费客户的账户会设为 Member。\n- **意义**：使用该功能的组织可在切换前确认策略是否为空，并按实际需要明确由成员或组织承担用量。\n- **置信度**：高（官方公告列明切换日期、适用范围和例外）。\n- **评分**：新颖度 1/2｜可靠度 2/2｜相关度 1/2｜可行动性 2/2｜总分 6/8\n- **标签**：#GitHubCopilot #代码审查 #用量管理\n\n## 今日结论\n\n- 达标素材 2 条，均为本次首次收录的近日发布。\n- 本次无新增实践或行动卡。\n",
+      "path": "growth/inbox/2026-11-30.md",
+      "actionCard": false,
+      "signalCount": 2
     },
     {
       "id": "education-inbox-2026-11-29.md",
