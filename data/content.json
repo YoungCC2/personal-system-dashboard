@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-01 09:09",
-  "generatedAtIso": "2026-12-01T01:09:41.167Z",
+  "generatedAt": "2026-12-01 21:07",
+  "generatedAtIso": "2026-12-01T13:07:11.944Z",
   "latestReportDate": "2026-12-01",
-  "latestDailyDate": "2026-11-30",
+  "latestDailyDate": "2026-12-01",
   "freshness": {
     "status": "current",
     "label": "数据已同步"
@@ -15,8 +15,8 @@
   "metrics": {
     "educationWeekly": 14,
     "growthWeekly": 14,
-    "educationDaily": 83,
-    "growthDaily": 81,
+    "educationDaily": 84,
+    "growthDaily": 82,
     "latestSignals": 3,
     "actionCards": 1,
     "practiceRecords": 5
@@ -34,6 +34,32 @@
       "path": "decisions.md",
       "actionCard": false,
       "signalCount": null
+    },
+    {
+      "id": "education-inbox-2026-12-01.md",
+      "type": "education",
+      "kind": "daily",
+      "title": "教育外部信号素材｜2026-12-01",
+      "date": "2026-12-01",
+      "period": "2026-12-01",
+      "excerpt": "发布日期：2026-11-30（教育部网站公开发布说明）",
+      "body": "# 教育外部信号素材｜2026-12-01\n\n## 1. 教育部发布中小学生人工智能素养框架\n\n- **来源**：[教育部发布说明](https://hudong.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202611/t20261130_1460032.html)、[教育部办公厅通知](https://hudong.moe.gov.cn/srcsite/A06/jcys_jyzb/202611/t20261126_1459657.html)、[基础教育司答记者问](https://hudong.moe.gov.cn/jyb_xwfb/s271/202611/t20261130_1460034.html)\n- **发布日期**：2026-11-30（教育部网站公开发布说明）\n- **抓取日期**：2026-12-01\n- **事实**：框架覆盖价值观、知识、技能和思维四个维度，共 12 项指标。小学侧重感知体验，初中侧重理解应用，高中侧重综合创新。教育部将其作为课程建设、教学实施、资源开发与评价的指引。\n- **意义**：设计 AI 通识课程和教学评价时，可先按学段目标检查活动难度、事实核验和学生独立判断的要求。\n- **置信度**：高（主管部门公告、通知与问答相互印证）。\n- **评分**：新颖度 2/2｜可靠度 2/2｜相关度 2/2｜可行动性 2/2｜总分 8/8\n- **标签**：#教育部 #基础教育 #人工智能素养\n\n## 今日结论\n\n- 达标素材 1 条。另查教培、学签、托福、雅思、少儿英语及指定竞品。部分政府或竞品首页出现重定向、访问限制或无可读正文，相关范围仍有核验缺口。\n- 本次无新增实践或行动卡。\n",
+      "path": "education/inbox/2026-12-01.md",
+      "actionCard": false,
+      "signalCount": 1
+    },
+    {
+      "id": "growth-inbox-2026-12-01.md",
+      "type": "growth",
+      "kind": "daily",
+      "title": "成长外部信号 · 2026-12-01",
+      "date": "2026-12-01",
+      "period": "2026-12-01",
+      "excerpt": "抓取日期：2026-12-01（Asia/Shanghai）",
+      "body": "# 成长外部信号 · 2026-12-01\n\n- 抓取日期：2026-12-01（Asia/Shanghai）\n- 达标素材：2 条\n\n## npm 支持按计划批量审批暂存发布\n\n- 来源：[GitHub Changelog：npm batch approval for staged packages](https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages/)\n- 发布日期：2026-11-30\n- 事实：npm 的 Staged Publishing Plans 可把多项暂存发布归入同一个计划，经一次双因素认证审批；每个包在同一计划中最多纳入一个暂存版本。\n- 意义：多包项目可以减少重复审批，并缩短关联包先后发布造成的版本不一致窗口。使用前仍应检查计划内版本和依赖关系。\n- 置信度：高（平台官方公告）\n- 评分：新颖度 2 / 可靠度 2 / 相关度 2 / 可行动性 2，共 8/8。\n- 标签：npm、发布流程、多包仓库\n\n## Node.js 24.23.0 LTS 增加直方图快照和差值接口\n\n- 来源：[Node.js 24.23.0 (LTS) 发布公告](https://nodejs.org/en/blog/release/v24.23.0)\n- 发布日期：2026-11-30\n- 事实：该 LTS 版本为 `perf_hooks` 的直方图增加 `snapshot()` 和 `diff()`，并新增 HTTP 请求头名称和值的布尔校验接口。\n- 意义：已有性能观测脚本可评估能否直接用快照和差值比较采样区间；采用新 API 前，先核对 CI 与生产环境的 Node.js 版本。\n- 置信度：高（项目官方发布公告）\n- 评分：新颖度 2 / 可靠度 2 / 相关度 2 / 可行动性 1，共 7/8。\n- 标签：Node.js、LTS、性能观测\n\n以上为外部信号；未记录个人实践，未新增行动卡。\n",
+      "path": "growth/inbox/2026-12-01.md",
+      "actionCard": false,
+      "signalCount": 2
     },
     {
       "id": "education-weekly-2026-W49.md",
