@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-01 21:07",
-  "generatedAtIso": "2026-12-01T13:07:11.944Z",
+  "generatedAt": "2026-12-02 21:15",
+  "generatedAtIso": "2026-12-02T13:15:57.108Z",
   "latestReportDate": "2026-12-01",
-  "latestDailyDate": "2026-12-01",
+  "latestDailyDate": "2026-12-02",
   "freshness": {
     "status": "current",
     "label": "数据已同步"
@@ -15,9 +15,9 @@
   "metrics": {
     "educationWeekly": 14,
     "growthWeekly": 14,
-    "educationDaily": 84,
-    "growthDaily": 82,
-    "latestSignals": 3,
+    "educationDaily": 85,
+    "growthDaily": 83,
+    "latestSignals": 2,
     "actionCards": 1,
     "practiceRecords": 5
   },
@@ -34,6 +34,32 @@
       "path": "decisions.md",
       "actionCard": false,
       "signalCount": null
+    },
+    {
+      "id": "education-inbox-2026-12-02.md",
+      "type": "education",
+      "kind": "daily",
+      "title": "教育外部信号素材｜2026-12-02",
+      "date": "2026-12-02",
+      "period": "2026-12-02",
+      "excerpt": "抓取日期：2026-12-02（Asia/Shanghai）",
+      "body": "# 教育外部信号素材｜2026-12-02\n\n- **抓取日期**：2026-12-02（Asia/Shanghai）\n- **达标素材**：0 条\n\n今日无重大更新。\n\n- 核查范围：教育政策与教培、留学签证、托福／雅思及指定少儿英语竞品。已收录的中小学生人工智能素养框架不重复保存；财务旧公告、营销盘点及无实质说明的版本更新不入选。\n- 核查入口：[ETS](https://www.ets.org/toefl.html)、[IELTS](https://ielts.org/news-and-insights)、[加拿大 IRCC](https://www.canada.ca/en/immigration-refugees-citizenship/news.html)、[英国学生签证](https://www.gov.uk/browse/visas-immigration/student-visas)、[澳大利亚学生签证](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500)、[伴鱼](https://www.banyu.com/web/download)、[VIPKID](https://www.vipkid.com.cn/)、[好未来 IR](https://ir.tal.com/)、[51Talk IR 公告](https://ir.51talk.com/Press-Releases?l=10)等。\n- 核验缺口：部分政策首页、国内应用商店及竞品官网未返回可读内容；结论只覆盖已核验的来源，不等于所有渠道均无变化。\n- 本次无新增实践或行动卡。\n",
+      "path": "education/inbox/2026-12-02.md",
+      "actionCard": false,
+      "signalCount": 0
+    },
+    {
+      "id": "growth-inbox-2026-12-02.md",
+      "type": "growth",
+      "kind": "daily",
+      "title": "成长外部信号｜2026-12-02",
+      "date": "2026-12-02",
+      "period": "2026-12-02",
+      "excerpt": "抓取日期：2026-12-02（Asia/Shanghai）",
+      "body": "# 成长外部信号｜2026-12-02\n\n- **抓取日期**：2026-12-02（Asia/Shanghai）\n- **达标素材**：2 条\n\n## 1. AWS Greenlight 预览：在智能体外部执行已批准的规则\n\n- **来源**：[AWS 发布公告](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/)、[产品说明](https://aws.amazon.com/greenlight/)\n- **发布日期**：2026-12-01\n- **事实**：Greenlight 可起草供人工审阅的策略，并检查规则缺口与冲突。批准后的策略部署到 Bedrock AgentCore Gateway 或 Strands Box，由智能体之外的系统在动作执行前校验。当前为预览。\n- **意义**：评估带写入权限的智能体时，可以区分哪些约束只是提示词，哪些由外部系统强制执行；预览能力不宜直接作为生产环境的唯一保护。\n- **置信度**：高（厂商发布公告及产品说明；未独立实测）。\n- **评分**：新颖度 2/2｜可靠度 2/2｜相关度 2/2｜可行动性 2/2｜总分 8/8\n- **标签**：#AI智能体 #权限控制 #AWS\n\n## 2. Shared Kiro Crew 支持团队使用同一个工作区\n\n- **来源**：[Kiro Crew 更新日志](https://kiro.dev/changelog/crew/)、[团队版发布说明](https://kiro.dev/blog/crew-for-teams/)\n- **发布日期**：2026-11-30（0.14.0 更新日志）\n- **事实**：团队可在自选主机运行共享 Crew。成员使用各自身份从桌面客户端加入；会话会显示发起者，消息和审批也保留操作者身份。AWS 控制台显示连接状态，不展示会话内容。\n- **意义**：团队比较共享开发工具时，可把“谁发起、谁审批、谁能看到会话内容”纳入验收，而不是只比较生成速度。\n- **置信度**：高（产品官方日志及发布说明；未独立实测）。\n- **评分**：新颖度 2/2｜可靠度 2/2｜相关度 2/2｜可行动性 1/2｜总分 7/8\n- **标签**：#开发工具 #团队协作 #审批留痕\n\n本次仅记录外部信号；无个人实践，不新增行动卡。\n",
+      "path": "growth/inbox/2026-12-02.md",
+      "actionCard": false,
+      "signalCount": 2
     },
     {
       "id": "education-inbox-2026-12-01.md",
