@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-03 10:54",
-  "generatedAtIso": "2026-12-03T02:54:25.458Z",
+  "generatedAt": "2026-12-03 23:13",
+  "generatedAtIso": "2026-12-03T15:13:33.372Z",
   "latestReportDate": "2026-12-03",
-  "latestDailyDate": "2026-12-02",
+  "latestDailyDate": "2026-12-03",
   "freshness": {
     "status": "current",
     "label": "数据已同步"
@@ -15,9 +15,9 @@
   "metrics": {
     "educationWeekly": 14,
     "growthWeekly": 15,
-    "educationDaily": 85,
-    "growthDaily": 83,
-    "latestSignals": 2,
+    "educationDaily": 86,
+    "growthDaily": 84,
+    "latestSignals": 3,
     "actionCards": 1,
     "practiceRecords": 5
   },
@@ -34,6 +34,32 @@
       "path": "decisions.md",
       "actionCard": false,
       "signalCount": null
+    },
+    {
+      "id": "education-inbox-2026-12-03.md",
+      "type": "education",
+      "kind": "daily",
+      "title": "教育外部信号素材｜2026-12-03",
+      "date": "2026-12-03",
+      "period": "2026-12-03",
+      "excerpt": "发布日期：2026-12-01",
+      "body": "# 教育外部信号素材｜2026-12-03\n\n## 1. 加拿大公布 2027 年学签省区受理配额\n\n- **来源**：[加拿大移民部（IRCC）公告及省区表](https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/2027-provincial-territorial-allocations-international-student-cap.html)\n- **发布日期**：2026-12-01\n- **抓取日期**：2026-12-03\n- **事实**：IRCC 预计 2027 年最多签发 403,000 份学签，包括 150,000 份面向新入境者和 253,000 份境内续签。对需省区证明信（PAL/TAL）的申请，最多受理 309,670 份，省区配额与 2026 年相同，其中安大略 104,780、魁北克 93,069。公立指定学习机构的硕博学位学生等继续豁免 PAL/TAL。受理配额不是批准量，也不是学校名额。\n- **意义**：核对 2027 年材料时应按学校、学位层级和省区区分 PAL/TAL 要求；学校具体名额不能由省区总量推断。\n- **置信度**：高（主管部门原始公告及配额表）。\n- **评分**：新颖度 2/2｜可靠度 2/2｜相关度 2/2｜可行动性 2/2｜总分 8/8\n- **标签**：#加拿大留学 #学签 #PALTAL\n\n## 今日结论\n\n- 达标素材 1 条。另检索教育政策、教培、留学签证、托福、雅思、少儿英语及指定竞品；部分政策首页、考试新闻及竞品入口不可读，未据此断言相关渠道没有变化。\n- 本次无新增实践或行动卡。\n",
+      "path": "education/inbox/2026-12-03.md",
+      "actionCard": false,
+      "signalCount": 1
+    },
+    {
+      "id": "growth-inbox-2026-12-03.md",
+      "type": "growth",
+      "kind": "daily",
+      "title": "成长外部信号素材｜2026-12-03",
+      "date": "2026-12-03",
+      "period": "2026-12-03",
+      "excerpt": "发布日期：2026-12-02",
+      "body": "# 成长外部信号素材｜2026-12-03\n\n## 1. Aurora PostgreSQL 推出数据库分支预览\n\n- **来源**：[AWS 发布公告](https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/)、[Aurora 用户指南](https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-branching.html)\n- **发布日期**：2026-12-02\n- **抓取日期**：2026-12-03\n- **事实**：数据库分支使用独立的无服务器计算和写时复制存储，分支中的写入不影响父库。分支继承父库的加密、访问控制及动态脱敏策略，达到设定生存期后自动删除。预览适用于 Aurora PostgreSQL 17 及以上的部分 AWS 区域。\n- **意义**：团队可以评估是否用独立分支并行验证数据库迁移。试用前应验证脱敏和访问边界，优先用测试数据。\n- **置信度**：高（官方公告与用户指南；未实测）。\n- **评分**：新颖度 2/2｜可靠度 2/2｜相关度 2/2｜可行动性 2/2｜总分 8/8\n- **标签**：#数据库 #迁移验证 #AWS\n\n## 2. Cloudflare R2 公布账户级默认带宽限制\n\n- **来源**：[Cloudflare 更新日志](https://developers.cloudflare.com/changelog/)、[R2 限制文档](https://developers.cloudflare.com/r2/platform/limits/)\n- **发布日期**：2026-12-01\n- **抓取日期**：2026-12-03\n- **事实**：R2 按账户设置默认带宽限制，上传和下载分别计量，默认各最高 100 Gbps，部分账户按历史用量设有更高限额。达到限额可能增加延迟；在并发压力下新请求可能收到 429。\n- **意义**：准备大规模数据迁移或排查高并发下的延迟时，先在 R2 Metrics 查看实际账户限额，再决定是否调整并发或申请提高限额。\n- **置信度**：高（官方更新日志与限制文档；未实测）。\n- **评分**：新颖度 2/2｜可靠度 2/2｜相关度 1/2｜可行动性 2/2｜总分 7/8\n- **标签**：#CloudflareR2 #对象存储 #容量规划\n\n## 今日结论\n\n- 达标素材 2 条。本次仅记录外部信号，无个人实践，不新增行动卡。\n",
+      "path": "growth/inbox/2026-12-03.md",
+      "actionCard": false,
+      "signalCount": 2
     },
     {
       "id": "growth-weekly-2026-W49.md",
