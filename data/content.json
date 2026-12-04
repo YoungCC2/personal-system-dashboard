@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-03 23:13",
-  "generatedAtIso": "2026-12-03T15:13:33.372Z",
+  "generatedAt": "2026-12-04 21:13",
+  "generatedAtIso": "2026-12-04T13:13:25.775Z",
   "latestReportDate": "2026-12-03",
-  "latestDailyDate": "2026-12-03",
+  "latestDailyDate": "2026-12-04",
   "freshness": {
     "status": "current",
     "label": "数据已同步"
@@ -15,8 +15,8 @@
   "metrics": {
     "educationWeekly": 14,
     "growthWeekly": 15,
-    "educationDaily": 86,
-    "growthDaily": 84,
+    "educationDaily": 87,
+    "growthDaily": 85,
     "latestSignals": 3,
     "actionCards": 1,
     "practiceRecords": 5
@@ -34,6 +34,32 @@
       "path": "decisions.md",
       "actionCard": false,
       "signalCount": null
+    },
+    {
+      "id": "education-inbox-2026-12-04.md",
+      "type": "education",
+      "kind": "daily",
+      "title": "教育外部信号素材｜2026-12-04",
+      "date": "2026-12-04",
+      "period": "2026-12-04",
+      "excerpt": "发布日期：2026-12-03（答记者问公开日期）",
+      "body": "# 教育外部信号素材｜2026-12-04\n\n## 1. 两部门将虚假招聘引流收费培训列为高校毕业生求职治理重点\n\n- **来源**：[人社部流动管理司答记者问](https://chinajob.mohrss.gov.cn/h5/c/2026-12-03/655013.shtml)；[教育部网站报道](https://hudong.moe.gov.cn/jyb_xwfb/s5147/202612/t20261203_1460542.html)\n- **发布日期**：2026-12-03（答记者问公开日期）\n- **抓取日期**：2026-12-04\n- **事实**：人社部、教育部要求高校审核进校招聘单位和人力资源服务机构的资质；属地人社部门须督促网络平台核验招聘账号、监测岗位信息，防止以虚假招聘将求职者引向付费培训或贷款。\n- **意义**：职业培训机构与校园或招聘平台合作时，可核对宣传页有没有把收费课程包装成岗位或面试机会。治理针对虚假招聘引流，不等于禁止普通收费培训。\n- **置信度**：高（主管部门直接解读）。\n- **评分**：新颖度 2/2｜可靠度 2/2｜相关度 2/2｜可行动性 2/2｜总分 8/8\n- **标签**：#教育政策 #职业培训 #校园招聘\n\n## 今日结论\n\n- 达标素材 1 条。留学签证、语言考试、少儿英语及指定竞品未核实到另一个达标变化；部分竞品入口未能读取，不能据此判断其没有更新。\n",
+      "path": "education/inbox/2026-12-04.md",
+      "actionCard": false,
+      "signalCount": 1
+    },
+    {
+      "id": "growth-inbox-2026-12-04.md",
+      "type": "growth",
+      "kind": "daily",
+      "title": "成长外部信号素材｜2026-12-04",
+      "date": "2026-12-04",
+      "period": "2026-12-04",
+      "excerpt": "发布日期：2026-12-01",
+      "body": "# 成长外部信号素材｜2026-12-04\n\n## 1. Cloudflare Workers 原生支持 Temporal 日期时间 API\n\n- **来源**：[Cloudflare Workers 发布说明](https://developers.cloudflare.com/changelog/post/2026-12-01-temporal-api/)\n- **发布日期**：2026-12-01\n- **抓取日期**：2026-12-04\n- **事实**：兼容日期在 2026-12-01 或之后的 Worker 默认启用 Temporal；较早兼容日期可用 `temporal` 标志单独开启。运行时可直接处理跨时区换算、纯日期和日历运算。\n- **意义**：维护定时任务时，可先测试 UTC 转上海时间跨日、跨月末的用例。旧项目可单独验证此功能，不必同时升级整个兼容日期。\n- **置信度**：高（官方发布说明，未实测）。\n- **评分**：新颖度 2/2｜可靠度 2/2｜相关度 2/2｜可行动性 2/2｜总分 8/8\n- **标签**：#JavaScript #时区 #CloudflareWorkers\n\n## 2. workerd 开放自托管多机集群实验\n\n- **来源**：[Cloudflare 集群实验公告](https://developers.cloudflare.com/changelog/post/2026-12-03-workerd-self-hosted-durable-objects/)\n- **发布日期**：2026-12-03\n- **抓取日期**：2026-12-04\n- **事实**：多个 workerd 实例可共享支持条件写入的对象存储桶，将 Durable Object 的 SQLite 状态持久化。实例停止后，其他实例可以接管。集群仍属实验功能，官方限定为运行代码可信的单一应用。\n- **意义**：需要在自有设施运行有状态应用时，可在测试环境验证实例关闭后已确认的写入是否仍可读取；这次发布不意味着适合直接承载生产流量。\n- **置信度**：高（运行时维护方公告，未实测）。\n- **评分**：新颖度 2/2｜可靠度 2/2｜相关度 1/2｜可行动性 2/2｜总分 7/8\n- **标签**：#自托管 #DurableObjects #故障恢复\n\n## 今日结论\n\n- 达标素材 2 条。仅记录外部发布，无新增个人实践或行动卡。\n",
+      "path": "growth/inbox/2026-12-04.md",
+      "actionCard": false,
+      "signalCount": 2
     },
     {
       "id": "education-inbox-2026-12-03.md",
