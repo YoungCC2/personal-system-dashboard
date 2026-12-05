@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-04 21:13",
-  "generatedAtIso": "2026-12-04T13:13:25.775Z",
+  "generatedAt": "2026-12-05 21:46",
+  "generatedAtIso": "2026-12-05T13:46:01.101Z",
   "latestReportDate": "2026-12-03",
-  "latestDailyDate": "2026-12-04",
+  "latestDailyDate": "2026-12-05",
   "freshness": {
     "status": "current",
     "label": "数据已同步"
@@ -15,8 +15,8 @@
   "metrics": {
     "educationWeekly": 14,
     "growthWeekly": 15,
-    "educationDaily": 87,
-    "growthDaily": 85,
+    "educationDaily": 88,
+    "growthDaily": 86,
     "latestSignals": 3,
     "actionCards": 1,
     "practiceRecords": 5
@@ -34,6 +34,32 @@
       "path": "decisions.md",
       "actionCard": false,
       "signalCount": null
+    },
+    {
+      "id": "education-inbox-2026-12-05.md",
+      "type": "education",
+      "kind": "daily",
+      "title": "教育外部信号素材｜2026-12-05",
+      "date": "2026-12-05",
+      "period": "2026-12-05",
+      "excerpt": "发布日期：2026-12-02（文件对外公布）",
+      "body": "# 教育外部信号素材｜2026-12-05\n\n## 1. 基础教育新意见明确每日体育课要求，重申校外培训分类管理\n\n- **来源**：[中办、国办《意见》全文（北京市人大网站转载）](https://www.bjrd.gov.cn/xwzx/zydt/202612/t20261203_4964207.html)；[教育部发布说明](https://hudong.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202612/t20261202_1460476.html)\n- **发布日期**：2026-12-02（文件对外公布）\n- **抓取日期**：2026-12-05\n- **事实**：《意见》要求中小学生每天上一节体育课，每天综合体育活动不少于两小时；同时重申严控学科类校外培训、规范非学科类培训。两小时指综合体育活动，并非两小时体育课。\n- **意义**：评估课后课程的可用时段，应查看当地学校实际课表。体育活动要求不意味着放宽校外培训，也不能单凭这份文件推断某项英语课程已获准开办。\n- **置信度**：高（教育部发布说明与公开文件全文一致）。\n- **评分**：新颖度 2/2｜可靠度 2/2｜相关度 2/2｜可行动性 1/2｜总分 7/8\n- **标签**：#基础教育 #校外培训 #课程安排\n\n## 今日结论\n\n- 达标素材 1 条。留学签证、托福／雅思及指定少儿英语竞品未核实到新的达标变化；部分应用商店和公司 IR 入口不可读，不据此判断其没有更新。\n",
+      "path": "education/inbox/2026-12-05.md",
+      "actionCard": false,
+      "signalCount": 1
+    },
+    {
+      "id": "growth-inbox-2026-12-05.md",
+      "type": "growth",
+      "kind": "daily",
+      "title": "成长外部信号素材｜2026-12-05",
+      "date": "2026-12-05",
+      "period": "2026-12-05",
+      "excerpt": "发布日期：2026-12-04",
+      "body": "# 成长外部信号素材｜2026-12-05\n\n## 1. GitHub 公布新应用用户令牌的到期规则\n\n- **来源**：[GitHub 官方变更公告](https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/)\n- **发布日期**：2026-12-04\n- **抓取日期**：2026-12-05\n- **事实**：自 2027-01-05 起，在 GitHub.com 或 GHE.com 新注册的 GitHub App 和 OAuth App 将不能关闭用户访问令牌的过期设置。新应用的用户访问令牌有效期为 8 小时，可通过刷新令牌续期。已签发的令牌不受这次变更影响。\n- **意义**：新建需要持续访问 GitHub 的应用时，应测试用户离线超过 8 小时后后台任务能否续期，而不只验证第一次登录。这不是对所有旧令牌的统一轮换要求。\n- **置信度**：高（平台公告，未实测）。\n- **评分**：新颖度 2/2｜可靠度 2/2｜相关度 2/2｜可行动性 2/2｜总分 8/8\n- **标签**：#GitHub #OAuth #开发工具\n\n## 2. Copilot 用量报告可区分用户发起与代理创建的拉取请求\n\n- **来源**：[GitHub Copilot 指标 API 公告](https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/)\n- **发布日期**：2026-12-04\n- **抓取日期**：2026-12-05\n- **事实**：面向企业和组织的用户级 1 天、28 天报告增加了拉取请求（PR）的创建、评审和合并数据。用户启动云代理后，由代理创建的 PR 已计入该用户的创建总数，同时标记为代理创建的子集。\n- **意义**：做团队复盘时，不要把代理创建数再加到创建总数上。两者的占比可以描述工具参与程度，但不能单独证明节省了时间或提高了质量。\n- **置信度**：高（平台给出字段定义，未实测）。\n- **评分**：新颖度 2/2｜可靠度 2/2｜相关度 1/2｜可行动性 2/2｜总分 7/8\n- **标签**：#GitHubCopilot #工程指标 #效率评估\n\n## 今日结论\n\n- 达标素材 2 条，仅记录外部变化，无新增个人实践或行动卡。\n",
+      "path": "growth/inbox/2026-12-05.md",
+      "actionCard": false,
+      "signalCount": 2
     },
     {
       "id": "education-inbox-2026-12-04.md",
