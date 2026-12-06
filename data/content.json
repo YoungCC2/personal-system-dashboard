@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-05 21:46",
-  "generatedAtIso": "2026-12-05T13:46:01.101Z",
+  "generatedAt": "2026-12-06 21:42",
+  "generatedAtIso": "2026-12-06T13:42:01.587Z",
   "latestReportDate": "2026-12-03",
-  "latestDailyDate": "2026-12-05",
+  "latestDailyDate": "2026-12-06",
   "freshness": {
     "status": "current",
     "label": "数据已同步"
@@ -15,9 +15,9 @@
   "metrics": {
     "educationWeekly": 14,
     "growthWeekly": 15,
-    "educationDaily": 88,
-    "growthDaily": 86,
-    "latestSignals": 3,
+    "educationDaily": 89,
+    "growthDaily": 87,
+    "latestSignals": 2,
     "actionCards": 1,
     "practiceRecords": 5
   },
@@ -34,6 +34,32 @@
       "path": "decisions.md",
       "actionCard": false,
       "signalCount": null
+    },
+    {
+      "id": "education-inbox-2026-12-06.md",
+      "type": "education",
+      "kind": "daily",
+      "title": "教育外部信号素材｜2026-12-06",
+      "date": "2026-12-06",
+      "period": "2026-12-06",
+      "excerpt": "发布日期：2026-12-04",
+      "body": "# 教育外部信号素材｜2026-12-06\n\n## 1. 2027 年一季度中国大陆雅思考位将于 12 月 7 日 15:00 开放报名\n\n- **来源**：[BC 雅思中国官方考期公告及分项日历](https://www.chinaielts.org/press-office/jan-to-march-ielts-seats)\n- **发布日期**：2026-12-04\n- **抓取日期**：2026-12-06\n- **事实**：本次开放普通雅思、英国签证及移民雅思（UKVI）和 UKVI 生活技能类三类考试。全国 65 个考期指前两类；生活技能类另有日历，各考点也不一定开齐所有场次。\n- **意义**：准备一季度递交申请的考生，可以在报名开放前按所需考试类别、目标城市和交分截止日选出备选场次。排期表里的参考出分日不是成绩交付承诺。\n- **置信度**：高（考试主办方公告附三类日历；未核验个人可订余位）。\n- **评分**：新颖度 2/2｜可靠度 2/2｜相关度 2/2｜可行动性 2/2｜总分 8/8\n- **标签**：#雅思 #考试报名 #留学规划\n\n## 今日结论\n\n- 达标素材 1 条。教育政策、教培、留学签证、托福、少儿英语及指定竞品未另收录。部分竞品官网、IR 和应用商店页面无法完整读取，不据此断言没有变化。\n",
+      "path": "education/inbox/2026-12-06.md",
+      "actionCard": false,
+      "signalCount": 1
+    },
+    {
+      "id": "growth-inbox-2026-12-06.md",
+      "type": "growth",
+      "kind": "daily",
+      "title": "成长外部信号素材｜2026-12-06",
+      "date": "2026-12-06",
+      "period": "2026-12-06",
+      "excerpt": "发布日期：2026-12-04",
+      "body": "# 成长外部信号素材｜2026-12-06\n\n## 1. GitHub 新增仓库测试覆盖率视图；目标线不会阻止合并\n\n- **来源**：[GitHub Code Quality 官方公告](https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/)\n- **发布日期**：2026-12-04\n- **抓取日期**：2026-12-06\n- **事实**：在 GitHub Team 和 Enterprise Cloud 的公开预览中，启用 Code Quality 并上传默认分支的 Cobertura XML 报告后，可查看行覆盖率及其变化。多份报告覆盖同一行时只计一次。维护者可设置覆盖率目标，但低于目标不会阻止合并；Enterprise Server 不在此次预览范围内。\n- **意义**：多个测试套件可以共用一张趋势图，减少人工汇总。若团队要求覆盖率不足的改动不能合并，仍须单独配置并验证 CI 检查，不能将图上的目标线当成已有的合并规则。\n- **置信度**：高（平台直接说明了输入格式、支持范围及限制；未实测）。\n- **评分**：新颖度 2/2｜可靠度 2/2｜相关度 2/2｜可行动性 2/2｜总分 8/8\n- **标签**：#GitHub #测试覆盖率 #持续集成\n\n## 今日结论\n\n- 达标素材 1 条，仅记录外部发布，无新增个人实践或行动卡。\n",
+      "path": "growth/inbox/2026-12-06.md",
+      "actionCard": false,
+      "signalCount": 1
     },
     {
       "id": "education-inbox-2026-12-05.md",
