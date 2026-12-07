@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-06 21:42",
-  "generatedAtIso": "2026-12-06T13:42:01.587Z",
+  "generatedAt": "2026-12-07 21:52",
+  "generatedAtIso": "2026-12-07T13:52:19.928Z",
   "latestReportDate": "2026-12-03",
-  "latestDailyDate": "2026-12-06",
+  "latestDailyDate": "2026-12-07",
   "freshness": {
     "status": "current",
     "label": "数据已同步"
   },
   "calendar": {
-    "isoWeek": 49,
+    "isoWeek": 50,
     "monthLabel": "12月",
     "yearLabel": "2026年"
   },
   "metrics": {
     "educationWeekly": 14,
     "growthWeekly": 15,
-    "educationDaily": 89,
-    "growthDaily": 87,
+    "educationDaily": 90,
+    "growthDaily": 88,
     "latestSignals": 2,
     "actionCards": 1,
     "practiceRecords": 5
@@ -34,6 +34,32 @@
       "path": "decisions.md",
       "actionCard": false,
       "signalCount": null
+    },
+    {
+      "id": "education-inbox-2026-12-07.md",
+      "type": "education",
+      "kind": "daily",
+      "title": "教育外部信号素材｜2026-12-07",
+      "date": "2026-12-07",
+      "period": "2026-12-07",
+      "excerpt": "发布日期：2026-12-07（对外公布；通知落款为 12 月 3 日）",
+      "body": "# 教育外部信号素材｜2026-12-07\n\n## 1. 教育部要求高校扩设 AI 微专业，以用人单位真实任务开发课程\n\n- **来源**：[教育部《关于做好2027届全国普通高校毕业生就业工作的通知》第12项](https://hudong.moe.gov.cn/srcsite/A15/s3265/202612/t20261207_1461218.html)；[教育部发布说明](https://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202612/t20261207_1461215.html)\n- **发布日期**：2026-12-07（对外公布；通知落款为 12 月 3 日）\n- **抓取日期**：2026-12-07\n- **事实**：在面向 2027 届毕业生的“双千”计划中，教育部要求各地各高校增设人工智能微专业和职业能力培训课程，以用人单位的真实业务场景设计 AI 应用训练，并完善学习成果的审核、登记。\n- **意义**：评估高校合作课程时，可以先问两个问题：企业提供了什么真实任务？学生的成果由谁、按什么标准验收？这项政策明确了课程方向，不代表任何具体高校已经招生或采购。\n- **置信度**：高（教育部通知原文）。\n- **评分**：新颖度 2/2｜可靠度 2/2｜相关度 2/2｜可行动性 2/2｜总分 8/8\n- **标签**：#教育政策 #高校就业 #人工智能微专业\n\n## 今日结论\n\n- 达标素材 1 条。昨天已收录的一季度雅思考期不重复计入；留学签证、托福和指定竞品未另收录。部分竞品官网、应用商店或 IR 页面未返回可读公告，不据此判定这些渠道没有更新。\n",
+      "path": "education/inbox/2026-12-07.md",
+      "actionCard": false,
+      "signalCount": 1
+    },
+    {
+      "id": "growth-inbox-2026-12-07.md",
+      "type": "growth",
+      "kind": "daily",
+      "title": "成长外部信号素材｜2026-12-07",
+      "date": "2026-12-07",
+      "period": "2026-12-07",
+      "excerpt": "发布日期：2026-12-04",
+      "body": "# 成长外部信号素材｜2026-12-07\n\n## 1. OpenCode 可立即运行定时任务，不改变下次执行时间\n\n- **来源**：[OpenCode v2.4.5 官方版本说明](https://opencode.ai/changelog/v2.4.5)\n- **发布日期**：2026-12-04\n- **抓取日期**：2026-12-07\n- **事实**：OpenCode 桌面端为已启用的定时任务增加了“Run now”。手动触发会计为一次正常运行，原有排期保持不变。\n- **意义**：修改任务后，可以用不写外部数据的测试任务立即验证结果，不必临时调整时钟。这个按钮不是模拟运行；如果原任务会发消息或发布文件，手动触发也应按一次实际执行来处理。\n- **置信度**：高（项目官方发布说明；未实测）。\n- **评分**：新颖度 2/2｜可靠度 2/2｜相关度 2/2｜可行动性 2/2｜总分 8/8\n- **标签**：#OpenCode #定时任务 #自动化验证\n\n## 今日结论\n\n- 达标素材 1 条，仅记录外部工具变化，无新增个人实践或行动卡。\n",
+      "path": "growth/inbox/2026-12-07.md",
+      "actionCard": false,
+      "signalCount": 1
     },
     {
       "id": "education-inbox-2026-12-06.md",
