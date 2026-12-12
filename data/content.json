@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-08 10:55",
-  "generatedAtIso": "2026-12-08T02:55:14.368Z",
+  "generatedAt": "2026-12-12 21:15",
+  "generatedAtIso": "2026-12-12T13:15:02.003Z",
   "latestReportDate": "2026-12-08",
-  "latestDailyDate": "2026-12-07",
+  "latestDailyDate": "2026-12-12",
   "freshness": {
     "status": "current",
     "label": "数据已同步"
@@ -15,9 +15,9 @@
   "metrics": {
     "educationWeekly": 15,
     "growthWeekly": 15,
-    "educationDaily": 90,
-    "growthDaily": 88,
-    "latestSignals": 2,
+    "educationDaily": 91,
+    "growthDaily": 89,
+    "latestSignals": 3,
     "actionCards": 1,
     "practiceRecords": 5
   },
@@ -34,6 +34,32 @@
       "path": "decisions.md",
       "actionCard": false,
       "signalCount": null
+    },
+    {
+      "id": "education-inbox-2026-12-12.md",
+      "type": "education",
+      "kind": "daily",
+      "title": "教育外部信号素材｜2026-12-12",
+      "date": "2026-12-12",
+      "period": "2026-12-12",
+      "excerpt": "发布日期：2026-12-04（通知落款）；筑波大学清单标注 2026 年 12 月更新。抓取日期：2026-12-12。",
+      "body": "# 教育外部信号素材｜2026-12-12\n\n## 1. 日本公布 2027 年政府奖学金大学推荐特别名额的报送日期\n\n- **来源**：[日本文部科学省募集通知](https://www.mext.go.jp/a_menu/koutou/ryugaku/1423055_00025.htm)；[筑波大学接收项目清单](https://www.tsukuba.ac.jp/campuslife/support-international/scholarships/mext/index.html)。\n- **发布日期**：2026-12-04（通知落款）；筑波大学清单标注 2026 年 12 月更新。**抓取日期**：2026-12-12。\n- **事实**：2027 年 4 月赴日的研究生层次和本科层次候选人，由大学在 1 月 4–15 日报送；10 月赴日的两类候选人分别在 2 月 19 日至 3 月 4 日、5 月 17–24 日报送。项目实施以 2027 年度预算获批为前提。\n- **意义**：做留学申请日历时，要把“学生向目标项目申请”和“大学向文部科学省报送”分开。以筑波大学为例，须先核对专业是否在接收清单，再查该项目自己的选拔期限；不能把 1 月 15 日直接当作学生截止日。\n- **置信度**：高（主管部门通知与接收院校说明）。**评分**：新颖度 1/2、可靠度 2/2、相关度 2/2、可行动性 2/2，总分 7/8。\n- **标签**：#日本留学 #奖学金 #申请时间\n\n本次收录 1 条。考试与指定竞品未核实到可另外收录的变化；部分官网、应用商店和投资者关系页面未返回可读内容，这些渠道仍有覆盖缺口。\n",
+      "path": "education/inbox/2026-12-12.md",
+      "actionCard": false,
+      "signalCount": 1
+    },
+    {
+      "id": "growth-inbox-2026-12-12.md",
+      "type": "growth",
+      "kind": "daily",
+      "title": "成长外部信号素材｜2026-12-12",
+      "date": "2026-12-12",
+      "period": "2026-12-12",
+      "excerpt": "发布日期：2026-12-10。抓取日期：2026-12-12。",
+      "body": "# 成长外部信号素材｜2026-12-12\n\n## 1. Cloudflare Artifacts 正式开放，可在本地测试 Git 事件\n\n- **来源**：[Cloudflare Artifacts 发布公告](https://developers.cloudflare.com/changelog/post/2026-12-10-artifacts-ga/)。\n- **发布日期**：2026-12-10。**抓取日期**：2026-12-12。\n- **事实**：Workers 免费计划也可使用 Artifacts，存储总额 100 MB，单仓库最多 32 MB。开发者可以在本地建仓、推送并测试 Git 事件订阅。新提供的浅派生接口只复制指定提交的文件，不带走原仓库历史、分支或标签。\n- **意义**：做模板仓库生成器时，可以用一个小型示例库验证两个问题：新仓库是否只含模板快照，推送后是否触发预期事件。无需先上传真实项目。\n- **置信度**：高（官方发布日志）。**评分**：新颖度 2/2、可靠度 2/2、相关度 2/2、可行动性 2/2，总分 8/8。\n- **标签**：#开发工具 #Git #本地测试\n\n## 2. Cloudflare CLI 1.0 支持验证和部署同一份构建产物\n\n- **来源**：[Cloudflare CLI 1.0 发布公告](https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/)。\n- **发布日期**：2026-12-08。**抓取日期**：2026-12-12。\n- **事实**：正式版的 `cf build` 生成标准构建产物；后续步骤可用 `--prebuilt` 复用该产物，无需再次构建。官方示例还给出了部署前的预演命令 `cf deploy --prebuilt --dry-run`。\n- **意义**：如果 CI 在测试后还会重新打包，可据此检查测试和发布是否用了同一份文件。预演只能核对待部署操作，不能替代功能测试。\n- **置信度**：高（官方发布日志）。**评分**：新颖度 1/2、可靠度 2/2、相关度 2/2、可行动性 2/2，总分 7/8。\n- **标签**：#开发效率 #持续集成 #构建\n\n以上均为外部发布信息，未记录个人试用或执行结果。\n",
+      "path": "growth/inbox/2026-12-12.md",
+      "actionCard": false,
+      "signalCount": 2
     },
     {
       "id": "education-weekly-2026-W50.md",
