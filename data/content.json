@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-12 21:15",
-  "generatedAtIso": "2026-12-12T13:15:02.003Z",
+  "generatedAt": "2026-12-16 21:13",
+  "generatedAtIso": "2026-12-16T13:13:17.188Z",
   "latestReportDate": "2026-12-08",
-  "latestDailyDate": "2026-12-12",
+  "latestDailyDate": "2026-12-16",
   "freshness": {
     "status": "current",
     "label": "数据已同步"
   },
   "calendar": {
-    "isoWeek": 50,
+    "isoWeek": 51,
     "monthLabel": "12月",
     "yearLabel": "2026年"
   },
   "metrics": {
     "educationWeekly": 15,
     "growthWeekly": 15,
-    "educationDaily": 91,
-    "growthDaily": 89,
+    "educationDaily": 93,
+    "growthDaily": 90,
     "latestSignals": 3,
     "actionCards": 1,
     "practiceRecords": 5
@@ -34,6 +34,45 @@
       "path": "decisions.md",
       "actionCard": false,
       "signalCount": null
+    },
+    {
+      "id": "education-inbox-2026-12-16.md",
+      "type": "education",
+      "kind": "daily",
+      "title": "教育外部信号素材｜2026-12-16",
+      "date": "2026-12-16",
+      "period": "2026-12-16",
+      "excerpt": "发布日期：2026-12-14",
+      "body": "# 教育外部信号素材｜2026-12-16\n\n## 1. 教育部推进中小学科学教育常态化，交流“慧问慧答”实践成果\n\n- **来源**：[教育部：2026 年全国中小学科学教育工作推进会召开](https://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/moe_1485/202612/t20261214_1462381.html)\n- **发布日期**：2026-12-14\n- **抓取日期**：2026-12-16\n- **事实**：教育部在全国推进会上要求继续落实“做中学”领航行动和“慧问慧答”活动，并建立长期保障机制。与会人员交流了“慧问慧答”的实践成果。此次通报没有新增课时或考试要求。\n- **意义**：评估科学课程时，可请供应方展示一项能在日常课堂重复开展的探究任务，说明学生如何提问、收集证据和修正结论。这比单次展示更能判断课程能否持续使用。\n- **置信度**：高（教育部会议通报；属于既有政策的实施进展）。\n- **评分**：新颖度 1/2｜可靠度 2/2｜相关度 2/2｜可行动性 1/2｜总分 6/8\n- **标签**：#基础教育 #科学教育 #课程设计\n\n本次收录 1 条。昨日已记录的 51Talk 季报不重复收录。部分应用商店和竞品官网未返回可读内容，不能据此认定相关产品没有更新。\n",
+      "path": "education/inbox/2026-12-16.md",
+      "actionCard": false,
+      "signalCount": 1
+    },
+    {
+      "id": "growth-inbox-2026-12-16.md",
+      "type": "growth",
+      "kind": "daily",
+      "title": "成长外部信号素材｜2026-12-16",
+      "date": "2026-12-16",
+      "period": "2026-12-16",
+      "excerpt": "发布日期：2026-12-15",
+      "body": "# 成长外部信号素材｜2026-12-16\n\n## 1. GitHub Copilot 云端会话可操作应用并返回截图或录像\n\n- **来源**：[GitHub Copilot 云端会话更新](https://github.blog/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/)\n- **发布日期**：2026-12-15\n- **抓取日期**：2026-12-16\n- **事实**：在支持云端会话的入口，Copilot 可以在云端沙箱内操作桌面应用和预装浏览器，运行、测试或调试应用，并分享交互截图或视频。\n- **意义**：复核界面缺陷时，可以要求代理按同一组步骤演示修复前后的差异。录像能说明操作过程，不能替代对保存结果等后台状态的断言。\n- **置信度**：高（GitHub 官方更新日志）。\n- **评分**：新颖度 2/2｜可靠度 2/2｜相关度 2/2｜可行动性 2/2｜总分 8/8\n- **标签**：#AI编程 #Copilot #交互测试\n\n## 2. GitHub 拉取请求可按提交保存评审材料，现处于公开预览\n\n- **来源**：[GitHub Pull Request Artifacts 公告](https://github.blog/changelog/2026-12-15-pull-request-artifacts-public-preview/)\n- **发布日期**：2026-12-15\n- **抓取日期**：2026-12-16\n- **事实**：在 GitHub.com 的 Feature Preview 中开启 Pull Request Artifacts 后，可在拉取请求的 Artifacts 页签查看 Markdown 或 HTML 附件。每份附件都可以关联到具体提交。\n- **意义**：多轮修改后，评审者可先对照报告对应的提交与当前版本，避免把旧截图或旧性能数据当作新版本的验收依据。\n- **置信度**：高（GitHub 官方预览公告）。\n- **评分**：新颖度 2/2｜可靠度 2/2｜相关度 2/2｜可行动性 2/2｜总分 8/8\n- **标签**：#代码评审 #GitHub #开发效率\n\n以上为外部发布信息，未记录个人实践。\n",
+      "path": "growth/inbox/2026-12-16.md",
+      "actionCard": false,
+      "signalCount": 2
+    },
+    {
+      "id": "education-inbox-2026-12-15.md",
+      "type": "education",
+      "kind": "daily",
+      "title": "教育外部信号素材｜2026-12-15",
+      "date": "2026-12-15",
+      "period": "2026-12-15",
+      "excerpt": "发布日期：2026-12-10；抓取日期：2026-12-15。",
+      "body": "# 教育外部信号素材｜2026-12-15\n\n## 1. 51Talk 三季度实际消课学员同比增长 31.8%，营业利润转正\n\n- **来源**：[51Talk 提交美国证交会的三季度业绩公告（附件 99.1）](https://www.sec.gov/Archives/edgar/data/1659494/000110465926136568/tm2631749d1_ex99-1.htm)\n- **发布日期**：2026-12-10；**抓取日期**：2026-12-15。\n- **事实**：截至 9 月 30 日的季度，实际消课的活跃学员约 14.84 万人，同比增长 31.8%；净营收 3,440 万美元，同比增长 30.7%。按美国通用会计准则，营业利润为 10 万美元，上年同期营业亏损 460 万美元；归属公司普通股股东的净亏损仍为 40 万美元。\n- **意义**：跟踪这家在线英语竞品时，可用消课人数衡量实际使用，而不用注册数替代。营业层面转正也不等于净盈利；下季度可用相同口径检查改善是否持续。\n- **置信度**：高（公司原始披露，季度数据未经审计）。\n- **评分**：新颖度 2/2｜可靠度 2/2｜相关度 2/2｜可行动性 1/2｜总分 7/8\n- **标签**：#指定竞品 #51Talk #在线英语 #季度业绩\n\n本日收录 1 条。教育政策、校外培训、签证、托福及雅思未另收录；部分官网及应用商店页面未能核验，不据此判断竞品没有更新。\n",
+      "path": "education/inbox/2026-12-15.md",
+      "actionCard": false,
+      "signalCount": 1
     },
     {
       "id": "education-inbox-2026-12-12.md",
