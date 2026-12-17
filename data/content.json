@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-17 13:08",
-  "generatedAtIso": "2026-12-17T05:08:56.743Z",
+  "generatedAt": "2026-12-17 21:45",
+  "generatedAtIso": "2026-12-17T13:45:22.851Z",
   "latestReportDate": "2026-12-17",
-  "latestDailyDate": "2026-12-16",
+  "latestDailyDate": "2026-12-17",
   "freshness": {
     "status": "current",
     "label": "数据已同步"
@@ -15,8 +15,8 @@
   "metrics": {
     "educationWeekly": 15,
     "growthWeekly": 16,
-    "educationDaily": 93,
-    "growthDaily": 90,
+    "educationDaily": 94,
+    "growthDaily": 91,
     "latestSignals": 3,
     "actionCards": 1,
     "practiceRecords": 5
@@ -34,6 +34,32 @@
       "path": "decisions.md",
       "actionCard": false,
       "signalCount": null
+    },
+    {
+      "id": "education-inbox-2026-12-17.md",
+      "type": "education",
+      "kind": "daily",
+      "title": "教育外部信号素材｜2026-12-17",
+      "date": "2026-12-17",
+      "period": "2026-12-17",
+      "excerpt": "发布日期：2026-12-16（丰顺县）；2026-12-08（广州市）",
+      "body": "# 教育外部信号素材｜2026-12-17\n\n## 1. 丰顺县与广州市相继要求无证校外培训机构停招、停收、停课\n\n- **来源**：[丰顺县教育局通告](https://www.fengshun.gov.cn/zwgk/gsgg/content/post_2976155.html)；[广州市教育局通告](https://jyj.gz.gov.cn/yw/tzgg/content/post_11141213.html)\n- **发布日期**：2026-12-16（丰顺县）；2026-12-08（广州市）\n- **抓取日期**：2026-12-17\n- **事实**：两地通告均覆盖面向 3 至 6 岁学龄前儿童和中小学生开展培训的机构及个人。应取得办学许可证但尚未取得的，即使已有营业执照，也须自通告发布起立即停止招生、收费和授课，并处理退费。持证机构须使用公示的预收费资金监管账户收款。\n- **意义**：核查两地合作校区时，可把办学许可范围与实际课程逐项比对，再核对付款页的收款账户是否与公示一致。两份通告反映当地执行情况，不代表全国新增规定。\n- **置信度**：高（两地教育局通告原文）。\n- **评分**：新颖度 1/2｜可靠度 2/2｜相关度 2/2｜可行动性 2/2｜总分 7/8\n- **标签**：#校外培训 #广东 #办学许可 #预收费\n\n本次收录 1 条。51Talk 季报已收录，不重复计入。斑马与叽里呱啦的应用商店页面未返回可读内容，未据此判断版本变化。\n",
+      "path": "education/inbox/2026-12-17.md",
+      "actionCard": false,
+      "signalCount": 1
+    },
+    {
+      "id": "growth-inbox-2026-12-17.md",
+      "type": "growth",
+      "kind": "daily",
+      "title": "成长外部信号素材｜2026-12-17",
+      "date": "2026-12-17",
+      "period": "2026-12-17",
+      "excerpt": "发布日期：2026-12-16 21:58 UTC（北京时间 12 月 17 日 05:58）",
+      "body": "# 成长外部信号素材｜2026-12-17\n\n## 1. GitHub CLI 2.108 起，新登录默认使用短期令牌\n\n- **来源**：[GitHub CLI 登录方式更新](https://github.blog/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/)\n- **发布日期**：2026-12-16 21:58 UTC（北京时间 12 月 17 日 05:58）\n- **抓取日期**：2026-12-17\n- **事实**：在 GitHub.com 使用浏览器设备授权流程登录时，GitHub CLI 从 2.108 版起默认申请短期 OAuth 令牌，并按需刷新。已有登录凭据不会自动切换，自行提供的令牌也不受此变更影响。\n- **意义**：排查定时脚本中途认证失败时，可先确认脚本是否长期缓存了令牌副本。CLI 自动刷新自己管理的凭据，但不会同步更新脚本此前保存的副本。\n- **置信度**：高（GitHub 官方更新日志）。\n- **评分**：新颖度 2/2｜可靠度 2/2｜相关度 2/2｜可行动性 2/2｜总分 8/8\n- **标签**：#GitHubCLI #自动化 #凭据管理\n\n## 2. Xcode 27.3 正式版内置编程助手可直接使用 GitHub Copilot\n\n- **来源**：[GitHub Copilot 在 Xcode 正式可用](https://github.blog/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/)\n- **发布日期**：2026-12-17 01:09 UTC（北京时间 12 月 17 日 09:09）\n- **抓取日期**：2026-12-17\n- **事实**：Xcode 27.3 用户可在 Settings → Intelligence 中配置 Copilot，用于浏览代码库和跨文件修改，无需安装测试版 Xcode。所有 Copilot 套餐均支持，原有独立扩展仍可使用。\n- **意义**：使用稳定版工具链的团队可以直接评估内置助手。复现跨文件编辑问题时，记录使用的是内置入口还是独立扩展，便于区分两种集成方式的差异。\n- **置信度**：高（GitHub 官方发布公告）。\n- **评分**：新颖度 2/2｜可靠度 2/2｜相关度 1/2｜可行动性 2/2｜总分 7/8\n- **标签**：#AI编程 #Xcode #Copilot\n\n以上为外部发布信息，未记录个人实践。\n",
+      "path": "growth/inbox/2026-12-17.md",
+      "actionCard": false,
+      "signalCount": 2
     },
     {
       "id": "growth-weekly-2026-W51.md",
