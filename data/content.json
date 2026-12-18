@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-17 21:45",
-  "generatedAtIso": "2026-12-17T13:45:22.851Z",
+  "generatedAt": "2026-12-18 21:16",
+  "generatedAtIso": "2026-12-18T13:16:27.208Z",
   "latestReportDate": "2026-12-17",
-  "latestDailyDate": "2026-12-17",
+  "latestDailyDate": "2026-12-18",
   "freshness": {
     "status": "current",
     "label": "数据已同步"
@@ -15,8 +15,8 @@
   "metrics": {
     "educationWeekly": 15,
     "growthWeekly": 16,
-    "educationDaily": 94,
-    "growthDaily": 91,
+    "educationDaily": 95,
+    "growthDaily": 92,
     "latestSignals": 3,
     "actionCards": 1,
     "practiceRecords": 5
@@ -34,6 +34,32 @@
       "path": "decisions.md",
       "actionCard": false,
       "signalCount": null
+    },
+    {
+      "id": "education-inbox-2026-12-18.md",
+      "type": "education",
+      "kind": "daily",
+      "title": "教育外部信号素材｜2026-12-18",
+      "date": "2026-12-18",
+      "period": "2026-12-18",
+      "excerpt": "发布日期：2026-12-18（教育部）；2026-12-17（北京）；2026-12-15（武汉轻工大学）",
+      "body": "# 教育外部信号素材｜2026-12-18\n\n## 1. 研考明日开考：智能眼镜不得带入考场，部分考点要求佩镜考生摘镜检查\n\n- **来源**：[教育部研考提示](https://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202612/t20261218_1462881.html)；[北京市政府门户转引北京教育考试院提示](https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202612/t20261217_4998570.html)；[武汉轻工大学考点入场提示](https://yjs.whpu.edu.cn/info/1070/6497.htm)\n- **发布日期**：2026-12-18（教育部）；2026-12-17（北京）；2026-12-15（武汉轻工大学）\n- **抓取日期**：2026-12-18\n- **事实**：2027 年全国硕士研究生招生考试初试于 12 月 19 至 20 日举行。教育部明确智能眼镜、智能手表等不得带入考场。北京和武汉轻工大学考点还要求所有佩戴眼镜的考生入场时配合摘镜检查。\n- **意义**：考前通知应区分“智能设备须按要求存放”和“普通眼镜需配合检查”。可提醒依赖智能眼镜矫正视力的考生提前准备普通眼镜，并按本人考点通知预留安检时间。\n- **置信度**：高（教育部通报与考点提示相互印证；摘镜流程不推及全部考点）。\n- **评分**：新颖度 1/2｜可靠度 2/2｜相关度 1/2｜可行动性 2/2｜总分 6/8\n- **标签**：#研考 #考前服务 #智能穿戴\n\n本次收录 1 条。指定竞品无可靠新动态，斑马和叽里呱啦的常规体验优化、问题修复未计入。\n",
+      "path": "education/inbox/2026-12-18.md",
+      "actionCard": false,
+      "signalCount": 1
+    },
+    {
+      "id": "growth-inbox-2026-12-18.md",
+      "type": "growth",
+      "kind": "daily",
+      "title": "成长外部信号素材｜2026-12-18",
+      "date": "2026-12-18",
+      "period": "2026-12-18",
+      "excerpt": "发布日期：2026-12-17 21:38 UTC（北京时间 12 月 18 日 05:38）",
+      "body": "# 成长外部信号素材｜2026-12-18\n\n## 1. GitHub MCP 可直接列出仓库的代码质量问题\n\n- **来源**：[GitHub MCP 代码质量工具公告](https://github.blog/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/)\n- **发布日期**：2026-12-17 21:38 UTC（北京时间 12 月 18 日 05:38）\n- **抓取日期**：2026-12-18\n- **事实**：GitHub MCP 新增 `list_code_quality_findings`，可按时间排序、分页列出未解决或已忽略的代码质量问题，再用已有工具查看详情。仓库须启用 GitHub Code Quality，使用者须有查看权限，MCP 端须开启 `code_quality` 工具集。\n- **意义**：整理维护清单时，可先让助手按时间列出未解决项，再挑选与当前改动有关的条目核对，省去手动查找和复制问题编号的步骤。\n- **置信度**：高（GitHub 官方更新日志）。\n- **评分**：新颖度 2/2｜可靠度 2/2｜相关度 2/2｜可行动性 1/2｜总分 7/8\n- **标签**：#AI编程 #MCP #代码质量\n\n## 2. Copilot 修正 VS Code 代理编辑重复计数，历史报表不回算\n\n- **来源**：[GitHub 关于 VS Code 代理统计的更正说明](https://github.blog/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/)\n- **发布日期**：2026-12-18 00:58 UTC（北京时间 12 月 18 日 08:58）\n- **抓取日期**：2026-12-18\n- **事实**：从 12 月 11 日的报表起，VS Code 代理编辑只计入 `agent_edit`，不再重复计入 `chat_panel_agent_mode`。约从 9 月中旬到 12 月 10 日的历史记录仍含重复计数。此次调整不影响计费。\n- **意义**：分析 28 天滚动报表时，先标出 12 月 11 日这个分界点。跨越该日的新增行数、删除行数或交互次数下降，不能直接解释为使用量减少。\n- **置信度**：高（GitHub 官方更正说明）。\n- **评分**：新颖度 2/2｜可靠度 2/2｜相关度 1/2｜可行动性 2/2｜总分 7/8\n- **标签**：#Copilot #VSCode #效率度量\n\n以上为外部发布信息，未记录个人实践。\n",
+      "path": "growth/inbox/2026-12-18.md",
+      "actionCard": false,
+      "signalCount": 2
     },
     {
       "id": "education-inbox-2026-12-17.md",
