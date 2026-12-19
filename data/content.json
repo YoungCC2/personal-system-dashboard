@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-18 21:16",
-  "generatedAtIso": "2026-12-18T13:16:27.208Z",
+  "generatedAt": "2026-12-19 21:20",
+  "generatedAtIso": "2026-12-19T13:20:44.791Z",
   "latestReportDate": "2026-12-17",
-  "latestDailyDate": "2026-12-18",
+  "latestDailyDate": "2026-12-19",
   "freshness": {
     "status": "current",
     "label": "数据已同步"
@@ -15,9 +15,9 @@
   "metrics": {
     "educationWeekly": 15,
     "growthWeekly": 16,
-    "educationDaily": 95,
-    "growthDaily": 92,
-    "latestSignals": 3,
+    "educationDaily": 96,
+    "growthDaily": 93,
+    "latestSignals": 4,
     "actionCards": 1,
     "practiceRecords": 5
   },
@@ -34,6 +34,32 @@
       "path": "decisions.md",
       "actionCard": false,
       "signalCount": null
+    },
+    {
+      "id": "education-inbox-2026-12-19.md",
+      "type": "education",
+      "kind": "daily",
+      "title": "教育外部信号素材｜2026-12-19",
+      "date": "2026-12-19",
+      "period": "2026-12-19",
+      "excerpt": "发布日期：2026-12-18（第四季度）；2026-09-22（第三季度）",
+      "body": "# 教育外部信号素材｜2026-12-19\n\n## 1. 武汉经开区校外培训白名单从 72 家增至 92 家，仍有 3 家持证机构待整改\n\n- **来源**：武汉经开区教育局[第四季度公示](https://www.whkfq.gov.cn/xxgk/fdzdgk/shgysy/jysy/202612/t20261218_2896230.html)及[第三季度公示](https://www.whkfq.gov.cn/xxgk/fdzdgk/shgysy/jysy/202609/t20260922_2852383.html)\n- **发布日期**：2026-12-18（第四季度）；2026-09-22（第三季度）\n- **抓取日期**：2026-12-19\n- **事实**：两期公示中，白名单由 72 家增至 92 家，灰名单由 10 家降至 3 家，黑名单由 2 家增至 3 家。第四季度灰名单机构已有培训资质，但尚未按要求在全国监管平台上架和销售相应课程。\n- **意义**：选课时除了核对校区名称与地址，还应确认具体课程能否在监管平台完成缴费。两期公示总数不同，不能把白名单净增的 20 家都算作整改通过。\n- **置信度**：高（区教育局两期公示，仅适用于该区）。\n- **评分**：新颖度 2/2｜可靠度 2/2｜相关度 1/2｜可行动性 2/2｜总分 7/8\n- **标签**：#校外培训 #预收费 #武汉经开区\n\n## 2. 深圳小学用出行设计任务，让学生检查并修改 AI 生成的方案\n\n- **来源**：[深圳市政府门户：宝民小学数字化融合应用经验全省分享](https://www.sz.gov.cn/cn/xxgk/zfxxgj/gqdt/content/post_13118026.html)\n- **发布日期**：2026-12-18\n- **抓取日期**：2026-12-19\n- **事实**：12 月 17 日的五年级示范课上，学生为有不同出行困难的人设计车辆。他们先说明使用者的需求，再编写提示词，按常识和需求修改生成结果，最后讲解设计过程。\n- **意义**：评估少儿 AI 课程时，可请学生对照初稿和改稿，指出哪项设计没有解决使用者的困难，并说明修改理由。这样能观察孩子是否在判断生成结果。\n- **置信度**：高（宝安区发布的课堂案例，不代表已验证教学效果）。\n- **评分**：新颖度 1/2｜可靠度 2/2｜相关度 2/2｜可行动性 2/2｜总分 7/8\n- **标签**：#基础教育 #AI素养 #课程评价\n\n指定竞品未核实到可靠新动态。斑马、叽里呱啦的常规优化和修复未收录。\n",
+      "path": "education/inbox/2026-12-19.md",
+      "actionCard": false,
+      "signalCount": 2
+    },
+    {
+      "id": "growth-inbox-2026-12-19.md",
+      "type": "growth",
+      "kind": "daily",
+      "title": "成长外部信号素材｜2026-12-19",
+      "date": "2026-12-19",
+      "period": "2026-12-19",
+      "excerpt": "发布日期：2026-12-18 19:18 UTC（北京时间 12 月 19 日 03:18）",
+      "body": "# 成长外部信号素材｜2026-12-19\n\n## 1. GitHub Copilot 已弃用 Kimi K3 和 MAI-Code-1.1-Flash\n\n- **来源**：[GitHub Copilot 模型弃用公告](https://github.blog/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/)\n- **发布日期**：2026-12-18 19:18 UTC（北京时间 12 月 19 日 03:18）\n- **抓取日期**：2026-12-19\n- **事实**：GitHub 确认于 12 月 18 日在 Copilot 聊天、代理模式、内联编辑和代码补全等入口弃用这两个模型。官方建议 Kimi K3 改用 Kimi K3.1 Pro，MAI-Code-1.1-Flash 改用 MAI Code 2 Flash。\n- **意义**：若工作流固定指定了旧模型，可先核对替代模型是否出现在选择器中。企业用户可能需要管理员先开放模型权限，再用同一批任务验证迁移效果。\n- **置信度**：高（GitHub 官方生效公告）。\n- **评分**：新颖度 1/2｜可靠度 2/2｜相关度 2/2｜可行动性 2/2｜总分 7/8\n- **标签**：#AI编程 #Copilot #模型迁移\n\n## 2. GitHub Apps 开放预览：同一组织的 Actions 工作流可免存应用私钥\n\n- **来源**：[GitHub Apps 工作流身份联合预览公告](https://github.blog/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/)\n- **发布日期**：2026-12-18 19:13 UTC（北京时间 12 月 19 日 03:13）\n- **抓取日期**：2026-12-19\n- **事实**：符合信任策略的工作流可在运行时用 OIDC 令牌换取短期安装访问令牌，无须在 Actions 中保存应用私钥。预览仅支持只能安装在所属组织内的私有 GitHub App 和该组织内的工作流。\n- **意义**：评估能否减少私钥维护工作时，可先按仓库、工作流文件和分支清点所需策略。每个应用最多配置 10 条策略，每条只覆盖一个仓库中一个分支上的一个工作流文件。\n- **置信度**：高（GitHub 官方预览公告）。\n- **评分**：新颖度 2/2｜可靠度 2/2｜相关度 2/2｜可行动性 1/2｜总分 7/8\n- **标签**：#GitHubActions #自动化 #身份管理\n\n以上为外部发布信息，未记录个人实践。\n",
+      "path": "growth/inbox/2026-12-19.md",
+      "actionCard": false,
+      "signalCount": 2
     },
     {
       "id": "education-inbox-2026-12-18.md",
