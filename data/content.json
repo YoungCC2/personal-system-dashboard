@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-19 21:20",
-  "generatedAtIso": "2026-12-19T13:20:44.791Z",
+  "generatedAt": "2026-12-20 21:16",
+  "generatedAtIso": "2026-12-20T13:16:14.100Z",
   "latestReportDate": "2026-12-17",
-  "latestDailyDate": "2026-12-19",
+  "latestDailyDate": "2026-12-20",
   "freshness": {
     "status": "current",
     "label": "数据已同步"
@@ -15,8 +15,8 @@
   "metrics": {
     "educationWeekly": 15,
     "growthWeekly": 16,
-    "educationDaily": 96,
-    "growthDaily": 93,
+    "educationDaily": 97,
+    "growthDaily": 94,
     "latestSignals": 4,
     "actionCards": 1,
     "practiceRecords": 5
@@ -34,6 +34,32 @@
       "path": "decisions.md",
       "actionCard": false,
       "signalCount": null
+    },
+    {
+      "id": "education-inbox-2026-12-20.md",
+      "type": "education",
+      "kind": "daily",
+      "title": "教育外部信号素材｜2026-12-20",
+      "date": "2026-12-20",
+      "period": "2026-12-20",
+      "excerpt": "发布日期：2026-12-19",
+      "body": "# 教育外部信号素材｜2026-12-20\n\n## 1. 苏州一所高职院校按教龄安排 AI 培训，征集 10 个教学案例\n\n- **来源**：[新华日报：苏州卫生职业技术学院推进教师数字素养提升（江苏省委新闻网转载）](https://zgjssw.gov.cn/yaowen/202612/t20261219_8601573.shtml)\n- **发布日期**：2026-12-19\n- **抓取日期**：2026-12-20\n- **事实**：该校首次把 AI 素养列为 32 名新教工入职培训的必修内容。99 名骨干教师围绕教学设计、课堂互动和反馈等任务进行实操，再把改过的方案带回课堂。学校另征集了 10 个 AI 教学应用案例。\n- **意义**：评估教师培训产品时，可要求展示一项教学活动的原稿、修改稿和实际课堂反馈，区分教师完成培训与学生取得进步这两件事。\n- **置信度**：中高（单校实践报道，未提供对照数据，不推断学习效果）。\n- **评分**：新颖度 1/2｜可靠度 1/2｜相关度 2/2｜可行动性 2/2｜总分 6/8\n- **标签**：#教师培训 #AI教育 #课程评价\n\n## 2. 11 月全国外语水平考试（WSK）已开放成绩和证书查询\n\n- **来源**：[中国教育考试网 WSK 首页](https://wsk.neea.edu.cn/)；[开通公告](https://wsk.neea.edu.cn/xhtml1/report/2612/51-1.htm)；[证书查询入口](https://wsk.neea.edu.cn/cert/)\n- **发布日期**：2026-12-18\n- **抓取日期**：2026-12-20\n- **事实**：中国教育考试网已开放 2026 年 11 月考次的 WSK 成绩及证书查询。该公告针对 WSK，不涉及托福或雅思。\n- **意义**：需要提交该考次成绩的申请人可核对项目所需材料，分别查询成绩或证书，避免只准备成绩截图。\n- **置信度**：中高（WSK 官网首页确认开通，发布日期由考试网两处公告的索引核对；详情页直接访问返回 403）。\n- **评分**：新颖度 1/2｜可靠度 2/2｜相关度 1/2｜可行动性 2/2｜总分 6/8\n- **标签**：#外语考试 #WSK #申请材料\n\n指定竞品未核实到可靠新动态。常规体验优化和问题修复未计入。\n",
+      "path": "education/inbox/2026-12-20.md",
+      "actionCard": false,
+      "signalCount": 2
+    },
+    {
+      "id": "growth-inbox-2026-12-20.md",
+      "type": "growth",
+      "kind": "daily",
+      "title": "成长外部信号素材｜2026-12-20",
+      "date": "2026-12-20",
+      "period": "2026-12-20",
+      "excerpt": "发布日期：2026-12-18",
+      "body": "# 成长外部信号素材｜2026-12-20\n\n## 1. Cloudflare 的 MCP 服务门户支持事件推送\n\n- **来源**：[Cloudflare 官方更新：Events over MCP](https://developers.cloudflare.com/changelog/post/2026-12-18-mcp-portals-events/)\n- **发布日期**：2026-12-18\n- **抓取日期**：2026-12-20\n- **事实**：客户端可通过 `events/list` 查看事件类型，用 `events/stream` 订阅已授权上游服务的事件。门户要求支持推送的无状态 MCP 2026-07-28 客户端，不支持通过门户轮询或使用 Webhook。\n- **意义**：为助手接入故障状态通知时，可先确认客户端支持的协议版本和上游可订阅的事件，再决定是否用推送替代定时查询。现有 Webhook 不能直接改填门户地址。\n- **置信度**：高（Cloudflare 官方更新日志）。\n- **评分**：新颖度 2/2｜可靠度 2/2｜相关度 2/2｜可行动性 1/2｜总分 7/8\n- **标签**：#MCP #事件推送 #自动化\n\n## 2. GitHub Copilot 云端会话可跨项目复用个人技能和自定义代理\n\n- **来源**：[GitHub 官方公告：通过 dotfiles 自定义云端 Copilot](https://github.blog/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/)\n- **发布日期**：2026-12-17\n- **抓取日期**：2026-12-20\n- **事实**：用户在云端设置中选定个人 dotfiles 仓库并启用同步后，Copilot 从其中的 `.copilot` 目录读取个人技能、自定义代理和指令。从 GitHub 网页或移动端启动的云端会话都可使用这些配置。\n- **意义**：跨项目通用的代码评审清单可以只维护一份。特定仓库的构建命令和交付约束仍适合留在项目内，避免把一个项目的规则套用到其他项目。\n- **置信度**：高（GitHub 官方更新日志）。\n- **评分**：新颖度 2/2｜可靠度 2/2｜相关度 2/2｜可行动性 2/2｜总分 8/8\n- **标签**：#AI编程 #Copilot #开发效率\n\n以上为外部发布信息，未记录个人实践。\n",
+      "path": "growth/inbox/2026-12-20.md",
+      "actionCard": false,
+      "signalCount": 2
     },
     {
       "id": "education-inbox-2026-12-19.md",
